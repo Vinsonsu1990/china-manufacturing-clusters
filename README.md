@@ -9,11 +9,17 @@ one link per town to a written profile.
 
 ## What is in here
 
-| File | Rows | One row per |
-|---|---|---|
-| `clusters.csv` | 126 | cluster × town (a town in two trades appears twice) |
+| File | Rows | One row per | Look something up by |
+|---|---|---|---|
+| `clusters.csv` | 126 | cluster × town (a town in two trades appears twice) | "what does Sanitaryware make?" |
+| `towns.csv` | 126 | town (its trades joined with `;`) | "what does Foshan make?" |
 
-Fields: `cluster`, `cluster_slug`, `town`, `page`, `profile_url`.
+The two files hold the same 125 towns from opposite directions, so you can read either
+one by cluster or by town without pivoting.
+
+- `clusters.csv` fields: `cluster`, `cluster_slug`, `town`, `page`, `profile_url`
+- `towns.csv` fields: `town`, `page`, `clusters`, `profile_url`
+
 `town` is the producing area as buyers say it — `Shiling, Huadu`, `Fusha, Zhongshan`,
 `Luncang, Nan'an` — not an administrative name you have to decode.
 
@@ -48,12 +54,20 @@ print(by_cluster["Sanitaryware"])
 # ['Chaozhou', 'Foshan', 'Changge', 'Fusha, Zhongshan', ...]
 ```
 
+The reverse lookup, without writing a pivot:
+
+```python
+rows = list(csv.DictReader(open("towns.csv", encoding="utf-8")))
+print([r["clusters"] for r in rows if r["town"] == "Foshan"])
+# ['Sanitaryware; Ceramics and tiles', 'Machinery and components']
+```
+
 A country-level view of the same data: <https://vehun.com/clusters>
 
 ## Licence and updates
 
 Data: CC BY 4.0 — use it, quote it, keep the attribution.
-Regenerated when the underlying profiles change; every run rewrites the file end to end,
+Regenerated when the underlying profiles change; every run rewrites both files end to end,
 so diffs are real changes, not timestamps.
 
 Maintained by [VEHUN](https://vehun.com/) — public-record verification of Chinese
