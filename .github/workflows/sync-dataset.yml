@@ -2,7 +2,9 @@ name: sync-dataset
 
 # The published copy lives at https://vehun.com/datasets/*.csv and is generated
 # from the same source as the site, so this workflow keeps the repository from
-# drifting instead of hand-editing 48 KB of CSV.
+# drifting instead of hand-editing 48 KB of CSV. It also rewrites the counts in
+# README.md from the data itself, because hand-typed totals are how a dataset
+# starts lying about itself.
 
 on:
   push:
@@ -38,14 +40,39 @@ jobs:
           assert len(towns) >= 168, f'towns.csv only has {len(towns)} rows'
           missing = [r['place'] for r in rows if not r['note_url'].strip()]
           assert not missing, f'rows without a note: {missing[:5]}'
-          print(f'clusters {len(rows)} rows, towns {len(towns)} rows, all rows carry a note')
+          print(f'clusters {len(rows)} rows, towns {len(towns)} rows, every row carries a note')
           PY
 
-      - name: Commit if the file changed
+      - name: Align README counts with the data
+        run: |
+          python3 - <<'PY'
+          import csv, re
+          rows = list(csv.DictReader(open('clusters.csv', encoding='utf-8')))
+          towns = list(csv.DictReader(open('towns.csv', encoding='utf-8')))
+          n, m = len(rows), len(towns)
+          n_cities = len({r['city'] for r in rows})
+          n_trades = len({r['trade'] for r in rows})
+          multi = len({r['city'] for r in rows
+                       if len({x['trade'] for x in rows if x['city'] == r['city']}) > 1})
+          text = open('README.md', encoding='utf-8').read()
+          text = re.sub(r'^# China manufacturing clusters — .*$',
+                        f'# China manufacturing clusters — {n} place-and-trade rows, {m} towns, {n_trades} trades',
+                        text, count=1, flags=re.M)
+          text = re.sub(r'^(\| `clusters\.csv` \| )\d+', rf'\g<1>{n}', text, count=1, flags=re.M)
+          text = re.sub(r'^(\| `towns\.csv` \| )\d+', rf'\g<1>{m}', text, count=1, flags=re.M)
+          text = re.sub(r'Of the \d+ cities here, \d+ carry more than one trade',
+                        f'Of the {n_cities} cities here, {multi} carry more than one trade', text, count=1)
+          text = re.sub(r'Every one of the \d+ rows carries a published note — \d+ of \d+',
+                        f'Every one of the {n} rows carries a published note — {n} of {n}', text, count=1)
+          open('README.md', 'w', encoding='utf-8').write(text)
+          print(f'README aligned: {n} rows, {m} towns, {n_cities} cities, {n_trades} trades')
+          PY
+
+      - name: Commit if anything changed
         run: |
           git config user.name 'vehun-bot'
           git config user.email 'bot@vehun.com'
-          git add clusters.csv towns.csv
+          git add clusters.csv towns.csv README.md
           if git diff --cached --quiet; then
             echo 'dataset already current'
           else
