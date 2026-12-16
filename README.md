@@ -1,76 +1,86 @@
-# Chinese manufacturing clusters — 125 production towns, 15 trades
+# China manufacturing clusters — 190 place-and-trade rows, 168 towns, 15 trades
 
-A flat list of the Chinese towns that actually make a given product, so you can stop
-searching "China + product + supplier" and start with the geography.
+Which Chinese town makes what — so you can stop searching "China + product + supplier"
+and start with the geography.
 
 Tencent-style sourcing guides give you a country. A buying agent gives you a shortlist
-they are paid to give you. This is the layer underneath: **which town makes what**, with
-one link per town to a written profile.
+they are paid to give you. This is the layer underneath: **which town makes what**, and
+which towns make several things at once.
 
-## What is in here
+The point of the file is not the list. It is that **one town usually makes two or three
+things**: Foshan is sanitaryware, tiles, aluminium and knitwear; Wenzhou covers nine
+families; Quanzhou seven. Of the 82 cities here, 32 carry more than one trade. A supplier
+quoting on a product the town is *also* known for is a normal case — and the second or
+third trade is usually where the paperwork gets thin.
 
-| File | Rows | One row per | Look something up by |
+## Files
+
+| File | Rows | One row per | Use it for |
 |---|---|---|---|
-| `clusters.csv` | 190 | cluster × town (a town in two trades appears twice) | "what does Sanitaryware make?" |
-| `towns.csv` | 168 | town (its trades joined with `;`) | "what does Foshan make?" |
+| `clusters.csv` | 190 | place **and** trade | filtering by trade, comparing towns inside a trade |
+| `towns.csv` | 168 | place, trades joined with `;` | "what else does this town make?" |
 
-The two files hold the same 125 towns from opposite directions, so you can read either
-one by cluster or by town without pivoting.
+### `clusters.csv`
 
-- `clusters.csv` fields: `cluster`, `cluster_slug`, `town`, `page`, `profile_url`
-- `towns.csv` fields: `town`, `page`, `clusters`, `profile_url`
+| Column | Meaning |
+|---|---|
+| `trade` | product family, e.g. `Bath & sanitaryware` |
+| `trade_slug` | family slug, matches `/clusters/<slug>` on the site |
+| `place` | town, district or county-level city, as buyers name it |
+| `city` | prefecture-level city the place belongs to (`Dali, Nanhai` → `Foshan`) |
+| `province` | provincial-level unit |
+| `makes` | what is actually produced there, in plain terms |
+| `check` | the one document or question that decides a dispute in that trade |
+| `note_page` | slug of the long note for that town |
+| `note_url` | absolute URL of that note |
 
-`town` is the producing area as buyers say it — `Shiling, Huadu`, `Fusha, Zhongshan`,
+Every one of the 190 rows carries a published note — 190 of 190, so `note_page`
+is never empty. A note is a short read on what the town makes and the document or
+question that decides a dispute there; it is not a supplier list and carries no
+output figures.
+
+`place` is the producing area as buyers say it — `Shiling, Huadu`, `Fusha, Zhongshan`,
 `Luncang, Nan'an` — not an administrative name you have to decode.
 
-Trades covered: sanitaryware, ceramics and tiles, lighting, furniture, footwear,
-textiles and apparel, bags and leather, toys and juvenile products, hardware and cutlery,
-machinery and components, electronics and appliances, plastics and housewares,
-glass and packaging, eyewear / watches / stationery, home and garden materials.
+### `towns.csv`
 
-Coverage is uneven on purpose: a trade is listed when there is a written profile behind it
-that names the products, the tier of factory and the failure mode of that trade —
-not when a town merely appears somewhere on the internet.
+`place`, `city`, `province`, `trades` (semicolon separated), `trade_count`, `makes`.
+
+## Examples
+
+Every trade Foshan hosts:
+
+```bash
+grep ',"Foshan",' towns.csv
+```
+
+Towns making sanitaryware:
+
+```bash
+awk -F'","' 'NR>1 && $1=="Bath & sanitaryware" {print $3}' clusters.csv
+```
+
+Places that carry more than one trade:
+
+```bash
+awk -F'","' 'NR>1 && $5>1 {print $1" — "$5" trades: "$4}' towns.csv
+```
 
 ## What this is not
 
-- **A town is not a supplier.** Being in the right cluster narrows the search; it proves
-  nothing about any company.
-- **No verification is implied.** Nothing here has been checked against a register. The
-  profiles say so themselves: a cluster tells you who *could* make it, a registry record
-  tells you who the company on the invoice legally is, and neither tells you the factory
-  belongs to them.
-- Not a directory of factories, and not for sale. There are no paid placements in it.
+- Not a supplier list. A town appears because a trade is concentrated there, not because
+  every factory in it is equivalent.
+- Not a ranking, and it carries no output values. A province with more rows simply has
+  more towns we could fix at town or district level.
+- Not a quality signal. Inside most of these towns the spread between two factories is
+  wider than the spread between two towns.
 
-## Using it
+## Source and licence
 
-```python
-import csv, collections
-rows = list(csv.DictReader(open("clusters.csv", encoding="utf-8")))
-by_cluster = collections.defaultdict(list)
-for r in rows:
-    by_cluster[r["cluster"]].append(r["town"])
-print(by_cluster["Sanitaryware"])
-# ['Chaozhou', 'Foshan', 'Changge', 'Fusha, Zhongshan', ...]
-```
+Compiled from public material: the MIIT national lists of specialised SME industrial
+clusters (batches 2022–2025), named production regions published by the China National
+Light Industry Council, and provincial and municipal industry disclosures. Rows are kept
+only where a place could be fixed at town or district level. Corrections welcome as an
+issue.
 
-The reverse lookup, without writing a pivot:
-
-```python
-rows = list(csv.DictReader(open("towns.csv", encoding="utf-8")))
-print([r["clusters"] for r in rows if r["town"] == "Foshan"])
-# ['Sanitaryware; Ceramics and tiles', 'Machinery and components']
-```
-
-A country-level view of the same data: <https://vehun.com/clusters>
-
-## Licence and updates
-
-Data: CC BY 4.0 — use it, quote it, keep the attribution.
-Regenerated when the underlying profiles change; every run rewrites both files end to end,
-so diffs are real changes, not timestamps.
-
-Maintained by [VEHUN](https://vehun.com/) — public-record verification of Chinese
-suppliers, Chaozhou, Guangdong. If you want the register side of a specific company
-(the 18-character code, who owns it, whether the bank account matches the licence):
-<https://vehun.com/snapshot>
+Data: CC BY 4.0, attribution "VEHUN (vehun.com)". Code: MIT.
