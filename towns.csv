@@ -1,126 +1,169 @@
-town,page,clusters,profile_url
-"Baigou, Baoding",made-in-baigou-bags,Bags and leather,https://vehun.com/insights/made-in-baigou-bags
-"Pinghu, Jiaxing",made-in-pinghu-bags,Bags and leather,https://vehun.com/insights/made-in-pinghu-bags
-Quanzhou,made-in-quanzhou-bags,Bags and leather,https://vehun.com/insights/made-in-quanzhou-bags
-"Shiling, Huadu",made-in-shiling-handbags,Bags and leather,https://vehun.com/insights/made-in-shiling-handbags
-Suning,made-in-suning-fur,Bags and leather,https://vehun.com/insights/made-in-suning-fur
-"Tong'erbao, Liaoyang",made-in-tongerbao-fur,Bags and leather,https://vehun.com/insights/made-in-tongerbao-fur
-Changge,made-in-changge-sanitaryware,Sanitaryware,https://vehun.com/insights/made-in-changge-sanitaryware
-Chaozhou,made-in-chaozhou,Sanitaryware,https://vehun.com/insights/made-in-chaozhou
-Foshan,made-in-foshan,Sanitaryware; Ceramics and tiles,https://vehun.com/insights/made-in-foshan
-"Shuikou, Kaiping",made-in-kaiping,Sanitaryware,https://vehun.com/insights/made-in-kaiping
-"Luncang, Nan'an",made-in-nanan,Sanitaryware,https://vehun.com/insights/made-in-nanan
-Taizhou,made-in-taizhou-smart-seats,Sanitaryware,https://vehun.com/insights/made-in-taizhou-smart-seats
-"Fengnan, Tangshan",made-in-tangshan,Sanitaryware,https://vehun.com/insights/made-in-tangshan
-"Xiaolan, Zhongshan",made-in-xiaolan-bath-hardware,Sanitaryware,https://vehun.com/insights/made-in-xiaolan-bath-hardware
-"Fusha, Zhongshan",made-in-zhongshan,Sanitaryware,https://vehun.com/insights/made-in-zhongshan
-Dehua,made-in-dehua-porcelain,Ceramics and tiles,https://vehun.com/insights/made-in-dehua-porcelain
-Faku,made-in-faku-tiles,Ceramics and tiles,https://vehun.com/insights/made-in-faku-tiles
-Gao'an,made-in-gaoan,Ceramics and tiles,https://vehun.com/insights/made-in-gaoan
-Huairen,made-in-huairen-porcelain,Ceramics and tiles,https://vehun.com/insights/made-in-huairen-porcelain
-Jiajiang,made-in-jiajiang-tiles,Ceramics and tiles,https://vehun.com/insights/made-in-jiajiang-tiles
-Jianyang,made-in-jianyang-jian-ware,Ceramics and tiles,https://vehun.com/insights/made-in-jianyang-jian-ware
-Jingdezhen,made-in-jingdezhen,Ceramics and tiles,https://vehun.com/insights/made-in-jingdezhen
-Lichuan,made-in-lichuan-casseroles,Ceramics and tiles,https://vehun.com/insights/made-in-lichuan-casseroles
-Liling,made-in-liling-porcelain,Ceramics and tiles,https://vehun.com/insights/made-in-liling-porcelain
-Qinzhou,made-in-qinzhou-nixing,Ceramics and tiles,https://vehun.com/insights/made-in-qinzhou-nixing
-"Rongchang, Chongqing",made-in-rongchang-pottery,Ceramics and tiles,https://vehun.com/insights/made-in-rongchang-pottery
-Ruzhou,made-in-ruzhou-ru-ware,Ceramics and tiles,https://vehun.com/insights/made-in-ruzhou-ru-ware
-"Tengxian, Wuzhou",made-in-tengxian-tiles,Ceramics and tiles,https://vehun.com/insights/made-in-tengxian-tiles
-Yuzhou,made-in-yuzhou-jun-ware,Ceramics and tiles,https://vehun.com/insights/made-in-yuzhou-jun-ware
-Zibo,made-in-zibo-ceramics,Ceramics and tiles,https://vehun.com/insights/made-in-zibo-ceramics
-"Cixi, Ningbo",made-in-cixi-appliances,Electronics and appliances,https://vehun.com/insights/made-in-cixi-appliances
-"Dongfeng, Zhongshan",made-in-dongfeng-kitchen-appliances,Electronics and appliances,https://vehun.com/insights/made-in-dongfeng-kitchen-appliances
-Dongguan,made-in-dongguan-electronics,Electronics and appliances,https://vehun.com/insights/made-in-dongguan-electronics
-Hefei,made-in-hefei-appliances,Electronics and appliances,https://vehun.com/insights/made-in-hefei-appliances
-Huizhou,made-in-huizhou-audio-power,Electronics and appliances,https://vehun.com/insights/made-in-huizhou-audio-power
-"Kunshan, Suzhou",made-in-kunshan-ems,Electronics and appliances,https://vehun.com/insights/made-in-kunshan-ems
-"Nantou, Zhongshan",made-in-nantou-appliances,Electronics and appliances,https://vehun.com/insights/made-in-nantou-appliances
-"Shunde, Foshan",made-in-shunde-appliances,Electronics and appliances,https://vehun.com/insights/made-in-shunde-appliances
-"Yueqing, Wenzhou",made-in-yueqing-low-voltage,Electronics and appliances,https://vehun.com/insights/made-in-yueqing-low-voltage
-Danyang,made-in-danyang-eyewear,"Eyewear, watches and stationery",https://vehun.com/insights/made-in-danyang-eyewear
-Lishui,made-in-lishui-stationery,"Eyewear, watches and stationery",https://vehun.com/insights/made-in-lishui-stationery
-Ningbo,made-in-ningbo-stationery,"Eyewear, watches and stationery",https://vehun.com/insights/made-in-ningbo-stationery
-Ninghai,made-in-ninghai-stationery,"Eyewear, watches and stationery",https://vehun.com/insights/made-in-ninghai-stationery
-Shenzhen,made-in-shenzhen-watches,"Eyewear, watches and stationery",https://vehun.com/insights/made-in-shenzhen-watches
-Wenzhou,made-in-wenzhou-pens,"Eyewear, watches and stationery",https://vehun.com/insights/made-in-wenzhou-pens
-Yiwu,made-in-yiwu-market,"Eyewear, watches and stationery",https://vehun.com/insights/made-in-yiwu-market
-Yuhuan,made-in-yuhuan-eyewear-parts,"Eyewear, watches and stationery",https://vehun.com/insights/made-in-yuhuan-eyewear-parts
-"Bishan, Chongqing",made-in-bishan-footwear,Footwear,https://vehun.com/insights/made-in-bishan-footwear
-Gaomi,made-in-gaomi-canvas-shoes,Footwear,https://vehun.com/insights/made-in-gaomi-canvas-shoes
-"Gaoqiao, Zhenjiang",made-in-gaoqiao-snow-boots,Footwear,https://vehun.com/insights/made-in-gaoqiao-snow-boots
-Heshan,made-in-heshan-leather-shoes,Footwear,https://vehun.com/insights/made-in-heshan-leather-shoes
-Huidong,made-in-huidong-womens-shoes,Footwear,https://vehun.com/insights/made-in-huidong-womens-shoes
-Jinjiang,made-in-jinjiang-footwear,Footwear,https://vehun.com/insights/made-in-jinjiang-footwear
-Putian,made-in-putian-shoes,Footwear,https://vehun.com/insights/made-in-putian-shoes
-"Suining, Shangqiu",made-in-suining-sports-shoes,Footwear,https://vehun.com/insights/made-in-suining-sports-shoes
-Wenzhou,made-in-wenzhou-shoes,Footwear,https://vehun.com/insights/made-in-wenzhou-shoes
-Anji,made-in-anji-chairs,Furniture,https://vehun.com/insights/made-in-anji-chairs
-"Chongzhou, Chengdu",made-in-chongzhou-furniture,Furniture,https://vehun.com/insights/made-in-chongzhou-furniture
-"Dachong, Zhongshan",made-in-dachong-rosewood,Furniture,https://vehun.com/insights/made-in-dachong-rosewood
-"Houjie, Dongguan",made-in-houjie-upholstery,Furniture,https://vehun.com/insights/made-in-houjie-upholstery
-"Lecong, Shunde",made-in-lecong-furniture,Furniture,https://vehun.com/insights/made-in-lecong-furniture
-"Nankang, Ganzhou",made-in-nankang-furniture,Furniture,https://vehun.com/insights/made-in-nankang-furniture
-"Shengfang, Bazhou",made-in-shengfang-steel-furniture,Furniture,https://vehun.com/insights/made-in-shengfang-steel-furniture
-"Longjiang, Shunde",made-in-shunde-furniture,Furniture,https://vehun.com/insights/made-in-shunde-furniture
-Xianghe,made-in-xianghe-furniture,Furniture,https://vehun.com/insights/made-in-xianghe-furniture
-"Xinhui, Jiangmen",made-in-xinhui-classical-furniture,Furniture,https://vehun.com/insights/made-in-xinhui-classical-furniture
-"Boshan, Zibo",made-in-boshan-art-glass,"Glass, mirrors and packaging",https://vehun.com/insights/made-in-boshan-art-glass
-Dongguan,made-in-dongguan-packaging,"Glass, mirrors and packaging",https://vehun.com/insights/made-in-dongguan-packaging
-Fengyang,made-in-fengyang-glass,"Glass, mirrors and packaging",https://vehun.com/insights/made-in-fengyang-glass
-"Longgang, Wenzhou",made-in-longgang-printing,"Glass, mirrors and packaging",https://vehun.com/insights/made-in-longgang-printing
-"Qixian, Jinzhong",made-in-qixian-glassware,"Glass, mirrors and packaging",https://vehun.com/insights/made-in-qixian-glassware
-"Shahe, Xingtai",made-in-shahe-mirrors,"Glass, mirrors and packaging",https://vehun.com/insights/made-in-shahe-mirrors
-"Chao'an, Chaozhou",made-in-chaoan-stainless,"Hardware, tools and cutlery",https://vehun.com/insights/made-in-chaoan-stainless
-Danyang,made-in-danyang-diamond-tools,"Hardware, tools and cutlery",https://vehun.com/insights/made-in-danyang-diamond-tools
-Jiaxian,made-in-jiaxian-castiron,"Hardware, tools and cutlery",https://vehun.com/insights/made-in-jiaxian-castiron
-Jieyang,made-in-jieyang-stainless,"Hardware, tools and cutlery",https://vehun.com/insights/made-in-jieyang-stainless
-Wenzhou,made-in-wenzhou-lighters-razors,"Hardware, tools and cutlery",https://vehun.com/insights/made-in-wenzhou-lighters-razors
-"Xiaolan, Zhongshan",made-in-xiaolan-locks,"Hardware, tools and cutlery",https://vehun.com/insights/made-in-xiaolan-locks
-Yangjiang,made-in-yangjiang-knives,"Hardware, tools and cutlery",https://vehun.com/insights/made-in-yangjiang-knives
-Yongkang,made-in-yongkang,"Hardware, tools and cutlery",https://vehun.com/insights/made-in-yongkang
-"Yongnian, Handan",made-in-yongnian-fasteners,"Hardware, tools and cutlery",https://vehun.com/insights/made-in-yongnian-fasteners
-Linshu,made-in-linshu-willow,"Home, garden and natural materials",https://vehun.com/insights/made-in-linshu-willow
-Qingyuan,made-in-qingyuan-bamboo,"Home, garden and natural materials",https://vehun.com/insights/made-in-qingyuan-bamboo
-"Guzhen, Zhongshan",made-in-guzhen,Lighting,https://vehun.com/insights/made-in-guzhen
-"Henglan, Zhongshan",made-in-henglan-led-strips,Lighting,https://vehun.com/insights/made-in-henglan-led-strips
-Linyi,made-in-linyi-lighting,Lighting,https://vehun.com/insights/made-in-linyi-lighting
-Ningbo,made-in-ningbo-luminaires,Lighting,https://vehun.com/insights/made-in-ningbo-luminaires
-"Zouqu, Changzhou",made-in-zouqu-lighting,Lighting,https://vehun.com/insights/made-in-zouqu-lighting
-Changzhou,made-in-changzhou-robots,Machinery and components,https://vehun.com/insights/made-in-changzhou-robots
-Dongguan,made-in-dongguan-moulds,Machinery and components,https://vehun.com/insights/made-in-dongguan-moulds
-Foshan,made-in-foshan-ceramic-machinery,Machinery and components,https://vehun.com/insights/made-in-foshan-ceramic-machinery
-Jinan,made-in-jinan-machine-tools,Machinery and components,https://vehun.com/insights/made-in-jinan-machine-tools
-Ningbo,made-in-ningbo-moulds,Machinery and components,https://vehun.com/insights/made-in-ningbo-moulds
-Ruian,made-in-ruian-auto-parts,Machinery and components,https://vehun.com/insights/made-in-ruian-auto-parts
-Shenyang,made-in-shenyang-machine-tools,Machinery and components,https://vehun.com/insights/made-in-shenyang-machine-tools
-Wenling,made-in-wenling-pumps,Machinery and components,https://vehun.com/insights/made-in-wenling-pumps
-Wenzhou,made-in-wenzhou-pumps,Machinery and components,https://vehun.com/insights/made-in-wenzhou-pumps
-Xuzhou,made-in-xuzhou-construction,Machinery and components,https://vehun.com/insights/made-in-xuzhou-construction
-Yuhuan,made-in-yuhuan-brass-valves,Machinery and components,https://vehun.com/insights/made-in-yuhuan-brass-valves
-"Huangyan, Taizhou",made-in-huangyan-plastics,Plastics and housewares,https://vehun.com/insights/made-in-huangyan-plastics
-Jieyang,made-in-jieyang-plastics,Plastics and housewares,https://vehun.com/insights/made-in-jieyang-plastics
-Ningbo,made-in-ningbo-engineering-plastics,Plastics and housewares,https://vehun.com/insights/made-in-ningbo-engineering-plastics
-Shantou,made-in-shantou-packaging,Plastics and housewares,https://vehun.com/insights/made-in-shantou-packaging
-Taizhou,made-in-taizhou-plastics,Plastics and housewares,https://vehun.com/insights/made-in-taizhou-plastics
-Yuyao,made-in-yuyao-plastics,Plastics and housewares,https://vehun.com/insights/made-in-yuyao-plastics
-Changshu,made-in-changshu-apparel,Textiles and apparel,https://vehun.com/insights/made-in-changshu-apparel
-"Dalang, Dongguan",made-in-dalang-knitwear,Textiles and apparel,https://vehun.com/insights/made-in-dalang-knitwear
-"Datang, Zhuji",made-in-datang-socks,Textiles and apparel,https://vehun.com/insights/made-in-datang-socks
-"Gurao, Chaoyang",made-in-gurao-underwear,Textiles and apparel,https://vehun.com/insights/made-in-gurao-underwear
-Haining,made-in-haining-leather,Textiles and apparel,https://vehun.com/insights/made-in-haining-leather
-"Humen, Dongguan",made-in-humen-womenswear,Textiles and apparel,https://vehun.com/insights/made-in-humen-womenswear
-"Jimo, Qingdao",made-in-jimo-knitwear,Textiles and apparel,https://vehun.com/insights/made-in-jimo-knitwear
-Nantong,made-in-nantong-home-textiles,Textiles and apparel,https://vehun.com/insights/made-in-nantong-home-textiles
-"Puyuan, Tongxiang",made-in-puyuan-knitwear,Textiles and apparel,https://vehun.com/insights/made-in-puyuan-knitwear
-"Shengze, Wujiang",made-in-shengze-fabric,Textiles and apparel,https://vehun.com/insights/made-in-shengze-fabric
-Shengzhou,made-in-shengzhou-ties-scarves,Textiles and apparel,https://vehun.com/insights/made-in-shengzhou-ties-scarves
-Wuwei,made-in-wuwei-down,Textiles and apparel,https://vehun.com/insights/made-in-wuwei-down
-"Xiqiao, Nanhai",made-in-xiqiao-denim,Textiles and apparel,https://vehun.com/insights/made-in-xiqiao-denim
-"Yandu, Nanhai",made-in-yandu-lingerie,Textiles and apparel,https://vehun.com/insights/made-in-yandu-lingerie
-"Zhili, Huzhou",made-in-zhili-childrenswear,Textiles and apparel,https://vehun.com/insights/made-in-zhili-childrenswear
-"Chenghai, Shantou",made-in-chenghai,Toys and juvenile products,https://vehun.com/insights/made-in-chenghai
-Dongguan,made-in-dongguan-toys,Toys and juvenile products,https://vehun.com/insights/made-in-dongguan-toys
-"Hanjiang, Yangzhou",made-in-hanjiang-plush-toys,Toys and juvenile products,https://vehun.com/insights/made-in-hanjiang-plush-toys
-"Pinghu, Jiaxing",made-in-pinghu-strollers,Toys and juvenile products,https://vehun.com/insights/made-in-pinghu-strollers
-Yunhe,made-in-yunhe-wooden-toys,Toys and juvenile products,https://vehun.com/insights/made-in-yunhe-wooden-toys
+"place","city","province","trades","trade_count","makes"
+"Fengyang","Chuzhou","Anhui","Glass, mirrors & packaging","1","Daily glass, bottles, jars"
+"Fuyang, Anhui","Fuyang","Anhui","Home, garden & natural materials","1","Wicker, willow and rattan baskets, storage"
+"Hefei","Hefei","Anhui","Electronics & appliances","1","Large appliances and their supply chain"
+"Jingxian, Xuancheng","Xuancheng","Anhui","Eyewear, watches & stationery","1","Xuan paper, handmade paper, calligraphy paper"
+"Wuwei","Wuhu","Anhui","Textiles & apparel","1","Down and feather fill, quilts, jackets"
+"Bishan, Chongqing","Chongqing","Chongqing","Footwear","1","Footwear for western China"
+"Chongqing","Chongqing","Chongqing","Machinery & components","1","Motorcycles, engines, three-wheelers"
+"Rongchang, Chongqing","Chongqing","Chongqing","Ceramics & tiles","1","Daily and architectural ceramics"
+"Anhai, Jinjiang","Quanzhou","Fujian","Toys & juvenile","1","Plastic toys, electronic toys, plush"
+"Anxi, Quanzhou","Quanzhou","Fujian","Home, garden & natural materials","1","Rattan, seagrass and iron crafts, garden decor"
+"Cizao, Jinjiang","Quanzhou","Fujian","Ceramics & tiles","1","Wall and floor tiles, mosaics"
+"Dehua","Quanzhou","Fujian","Ceramics & tiles","1","White porcelain, figurines, tableware"
+"Fuan, Ningde","Ningde","Fujian","Machinery & components","1","Induction motors, alternators, generator sets"
+"Jianyang","Jianyang","Fujian","Ceramics & tiles","1","Jian ware tea bowls"
+"Jinjiang","Quanzhou","Fujian","Footwear","1","Sports shoes, EVA, soles"
+"Luncang, Nan'an","Quanzhou","Fujian","Bath & sanitaryware","1","Taps, valves, brass fittings"
+"Putian","Putian","Fujian","Footwear","1","Sneaker OEM for foreign labels"
+"Quanzhou","Quanzhou","Fujian","Bags & leather","1","Bags, backpacks, travel goods"
+"Shishi, Quanzhou","Quanzhou","Fujian","Textiles & apparel","1","Men's casual wear, trousers, jackets"
+"Shuitou, Nan'an","Quanzhou","Fujian","Home, garden & natural materials","1","Marble, granite, engineered stone slabs"
+"Xianyou, Putian","Putian","Fujian","Furniture","1","Classical hardwood furniture, rosewood carving"
+"Chang'an, Dongguan","Dongguan","Guangdong","Hardware, tools & cutlery","1","Moulds, precision hardware, small CNC parts"
+"Chao'an, Chaozhou","Chaozhou","Guangdong","Hardware, tools & cutlery","1","Stainless steel products, kitchenware"
+"Chaonan, Shantou","Shantou","Guangdong","Textiles & apparel","1","Underwear, bras, lace"
+"Chaozhou","Chaozhou","Guangdong","Bath & sanitaryware","1","WCs, basins, smart toilets, everyday porcelain"
+"Chenghai, Shantou","Shantou","Guangdong","Toys & juvenile","1","Plastic toys, RC, dolls, building sets"
+"Dachong, Zhongshan","Zhongshan","Guangdong","Furniture","1","Rosewood and classical furniture"
+"Dalang, Dongguan","Dongguan","Guangdong","Textiles & apparel","1","Knitwear, sweaters"
+"Dali, Nanhai","Foshan","Guangdong","Hardware, tools & cutlery","1","Aluminium extrusions, window and door profiles, curtain-wall sections"
+"Dongfeng, Zhongshan","Zhongshan","Guangdong","Electronics & appliances","1","Small kitchen appliances"
+"Dongguan","Dongguan","Guangdong","Electronics & appliances;Glass, mirrors & packaging;Machinery & components;Toys & juvenile","4","Electronics assembly, components, PCBA | Printing and packaging | Precision moulds, tooling | Toy OEM for foreign brands"
+"Foshan","Foshan","Guangdong","Bath & sanitaryware;Ceramics & tiles;Machinery & components","3","Sanitaryware brands, tiles, showrooms | Tiles, slabs, mosaics | Ceramic machinery, presses"
+"Fusha, Zhongshan","Zhongshan","Guangdong","Bath & sanitaryware","1","Shower enclosures, trays, glass"
+"Gurao, Chaoyang","Shantou","Guangdong","Textiles & apparel","1","Underwear at volume"
+"Guzhen, Zhongshan","Zhongshan","Guangdong","Lighting","1","Decorative lighting, LED fixtures"
+"Henglan, Zhongshan","Zhongshan","Guangdong","Lighting","1","LED strips, commercial lighting"
+"Heshan","Jiangmen","Guangdong","Footwear","1","Men's leather shoes"
+"Houjie, Dongguan","Dongguan","Guangdong","Furniture","1","Furniture, upholstery, exhibition"
+"Huidong","Huizhou","Guangdong","Footwear","1","Women's shoes"
+"Huizhou","Huizhou","Guangdong","Electronics & appliances","1","Audio, batteries, power supplies"
+"Humen, Dongguan","Dongguan","Guangdong","Textiles & apparel","1","Women's wear"
+"Jiangmen","Jiangmen","Guangdong","Machinery & components","1","Motorcycles, engines, e-mopeds and parts"
+"Jieyang","Jieyang","Guangdong","Hardware, tools & cutlery;Plastics & housewares","2","Stainless kitchenware, trays, kettles | Plastic slippers, housewares"
+"Lecong, Shunde","Foshan","Guangdong","Furniture","1","Furniture and materials market"
+"Longjiang, Shunde","Foshan","Guangdong","Furniture","1","Furniture production, materials"
+"Nantou, Zhongshan","Zhongshan","Guangdong","Electronics & appliances","1","Small appliances, brand owners and OEM"
+"Puning, Jieyang","Jieyang","Guangdong","Textiles & apparel","1","Underwear, sleepwear, seamless knits"
+"Shantou","Shantou","Guangdong","Plastics & housewares","1","Plastic products, packaging"
+"Shaxi, Zhongshan","Zhongshan","Guangdong","Textiles & apparel","1","Casual wear, denim, washed garments"
+"Shenzhen","Shenzhen","Guangdong","Electronics & appliances;Eyewear, watches & stationery;Textiles & apparel","3","Consumer electronics, ODM design | Watches, smart wearables | Womenswear, designer labels, small-batch runs"
+"Shiling, Huadu","Guangzhou","Guangdong","Bags & leather","1","Leather goods, handbags"
+"Shuikou, Kaiping","Jiangmen","Guangdong","Bath & sanitaryware","1","Taps, mixers, showers for export"
+"Shunde, Foshan","Foshan","Guangdong","Electronics & appliances","1","Home appliances, white goods"
+"Xiaolan, Zhongshan","Zhongshan","Guangdong","Bath & sanitaryware;Hardware, tools & cutlery","2","Locks, hinges, bathroom hardware | Locks and architectural hardware"
+"Xinhui, Jiangmen","Jiangmen","Guangdong","Furniture","1","Classical furniture, carved pieces"
+"Xiqiao, Nanhai","Foshan","Guangdong","Textiles & apparel","1","Denim and woven fabric"
+"Yandu, Nanhai","Foshan","Guangdong","Textiles & apparel","1","Underwear, lingerie"
+"Yangjiang","Yangjiang","Guangdong","Hardware, tools & cutlery","1","Knives, scissors, kitchen tools"
+"Zhangcha, Chancheng","Foshan","Guangdong","Textiles & apparel","1","Knitted fabric, jersey, fleece by the roll"
+"Zhuhai","Zhuhai","Guangdong","Electronics & appliances","1","Printer cartridges, toner, 3D filament"
+"Qinzhou","Qinzhou","Guangxi","Ceramics & tiles","1","Nixing pottery"
+"Tengxian, Wuzhou","Wuzhou","Guangxi","Ceramics & tiles","1","Tiles from a newer inland base"
+"Anping, Hengshui","Hengshui","Hebei","Hardware, tools & cutlery","1","Wire mesh, welded mesh, fencing panels, gabion"
+"Baigou, Baoding","Baoding","Hebei","Bags & leather","1","Bags, luggage, PU leather goods"
+"Fengnan, Tangshan","Tangshan","Hebei","Bath & sanitaryware","1","Sanitaryware, bone china, industrial porcelain"
+"Gaoyang, Baoding","Baoding","Hebei","Home, garden & natural materials","1","Terry towels, bathrobes, cotton home textiles"
+"Pingxiang, Xingtai","Xingtai","Hebei","Machinery & components","1","Children's bicycles, balance bikes, strollers, ride-ons"
+"Qinghe, Xingtai","Xingtai","Hebei","Textiles & apparel","1","Cashmere and wool knitwear, dehaired cashmere"
+"Shahe, Xingtai","Xingtai","Hebei","Glass, mirrors & packaging","1","Mirrors, mirror processing"
+"Shengfang, Bazhou","Langfang","Hebei","Furniture","1","Steel and glass furniture"
+"Suning","Suning","Hebei","Bags & leather","1","Fur and fur garments"
+"Xianghe","Langfang","Hebei","Furniture","1","Furniture market for northern China"
+"Yongnian, Handan","Handan","Hebei","Hardware, tools & cutlery","1","Fasteners, bolts, nuts"
+"Changge","Xuchang","Henan","Bath & sanitaryware","1","Sanitaryware for the domestic central market"
+"Changyuan, Xinxiang","Xinxiang","Henan","Machinery & components","1","Overhead and gantry cranes, hoists, crane parts"
+"Jiaxian","Pingdingshan","Henan","Hardware, tools & cutlery","1","Cast iron cookware"
+"Lankao, Kaifeng","Kaifeng","Henan","Home, garden & natural materials","1","Paulownia soundboards, guzheng and pipa bodies"
+"Luoyang","Luoyang","Henan","Machinery & components","1","Large bearings, slewing rings, precision machine-tool bearings"
+"Ruzhou","Pingdingshan","Henan","Ceramics & tiles","1","Ru ware reproductions, art ceramics"
+"Suining, Shangqiu","Shangqiu","Henan","Footwear","1","Sports shoes at volume"
+"Yuzhou","Xuchang","Henan","Ceramics & tiles","1","Jun ware and art ceramics"
+"Shiyan, Hubei","Hubei","Hubei","Machinery & components","1","Commercial vehicle parts, powertrain, chassis components"
+"Xiantao","Xiantao","Hubei","Textiles & apparel","1","Nonwoven fabric, masks, wipes, protective gowns"
+"Changsha","Changsha","Hunan","Machinery & components","1","Concrete pumps, truck cranes, excavation equipment"
+"Liling","Zhuzhou","Hunan","Ceramics & tiles","1","Underglaze colour, hotel porcelain"
+"Shaodong, Shaoyang","Shaoyang","Hunan","Bags & leather","1","Luggage, backpacks, school bags"
+"Changshu","Suzhou","Jiangsu","Textiles & apparel","1","Apparel, outerwear"
+"Changzhou","Changzhou","Jiangsu","Machinery & components","1","Robots, motion components"
+"Danyang","Zhenjiang","Jiangsu","Eyewear, watches & stationery;Hardware, tools & cutlery","2","Eyewear frames and lenses | Diamond tools, saw blades, eyewear"
+"Dieshiqiao, Haimen","Nantong","Jiangsu","Home, garden & natural materials","1","Bedding sets, quilts, pillow covers"
+"Gaoqiao, Zhenjiang","Zhenjiang","Jiangsu","Footwear","1","Snow boots"
+"Hanjiang, Yangzhou","Yangzhou","Jiangsu","Toys & juvenile","1","Plush toys and gifts"
+"Hutang, Wujin","Changzhou","Jiangsu","Textiles & apparel","1","Coloured woven fabric, denim, cotton grey cloth"
+"Jiangyin, Wuxi","Wuxi","Jiangsu","Textiles & apparel","1","Wool and worsted fabric, suits"
+"Kunshan, Suzhou","Suzhou","Jiangsu","Electronics & appliances","1","Electronics manufacturing services"
+"Likou, Xiangcheng","Suzhou","Jiangsu","Furniture","1","Upholstered furniture, hotel case goods"
+"Nantong","Nantong","Jiangsu","Textiles & apparel","1","Home textiles, bedding"
+"Qidong, Nantong","Nantong","Jiangsu","Machinery & components","1","Drills, grinders, saws and power-tool parts"
+"Rugao, Nantong","Nantong","Jiangsu","Home, garden & natural materials","1","Nursery stock, bonsai, garden pots"
+"Shengze, Wujiang","Suzhou","Jiangsu","Textiles & apparel","1","Filament fabric, linings, technical textiles"
+"Wuxi","Wuxi","Jiangsu","Machinery & components","1","Electric two-wheelers, e-bike frames, battery packs"
+"Xuzhou","Xuzhou","Jiangsu","Machinery & components","1","Construction machinery, components"
+"Yixing, Wuxi","Wuxi","Jiangsu","Ceramics & tiles","1","Architectural ceramics, art ceramics, kiln furniture"
+"Zouqu, Changzhou","Changzhou","Jiangsu","Lighting","1","Lighting wholesale market, fittings"
+"Gao'an","Yichun","Jiangxi","Ceramics & tiles","1","Wall and floor tiles, volume lines"
+"Jingdezhen","Jingdezhen","Jiangxi","Ceramics & tiles","1","Studio and art porcelain, small batches"
+"Jinxian, Nanchang","Nanchang","Jiangxi","Eyewear, watches & stationery","1","Calligraphy brushes, ink sticks, stationery sets"
+"Lichuan","Fuzhou","Jiangxi","Ceramics & tiles","1","Ceramic casseroles and cooking pots"
+"Nankang, Ganzhou","Ganzhou","Jiangxi","Furniture","1","Solid wood furniture"
+"Faku","Shenyang","Liaoning","Ceramics & tiles","1","Tiles for northern China"
+"Shenyang","Shenyang","Liaoning","Machinery & components","1","Machine tools, heavy equipment"
+"Tong'erbao, Liaoyang","Liaoyang","Liaoning","Bags & leather","1","Fur garments"
+"Boshan, Zibo","Zibo","Shandong","Glass, mirrors & packaging","1","Art glass, glassware"
+"Gaomi","Gaomi","Shandong","Footwear","1","Canvas and rubber footwear"
+"Heze","Heze","Shandong","Home, garden & natural materials","1","Paulownia and poplar board, wooden crafts"
+"Jimo, Qingdao","Qingdao","Shandong","Textiles & apparel","1","Knitwear, children's wear"
+"Jinan","Jinan","Shandong","Machinery & components","1","Machine tools, presses"
+"Liangshan, Jining","Jining","Shandong","Machinery & components","1","Semi-trailers, tankers, tippers, axles and suspensions"
+"Linqing, Liaocheng","Liaocheng","Shandong","Machinery & components","1","Tapered roller and deep-groove bearings"
+"Linshu","Linshu","Shandong","Home, garden & natural materials","1","Willow and wicker baskets, storage, garden ware"
+"Linyi","Linyi","Shandong","Lighting","1","Lighting wholesale market for northern China"
+"Qingdao","Qingdao","Shandong","Electronics & appliances","1","White goods, refrigerators, washing machines, small appliances"
+"Shouguang, Weifang","Weifang","Shandong","Home, garden & natural materials","1","Plywood, MDF, veneered panels, wood doors"
+"Tengzhou, Zaozhuang","Zaozhuang","Shandong","Machinery & components","1","Lathes, milling and drilling machines, machining centres"
+"Zibo","Zibo","Shandong","Ceramics & tiles","1","Tiles, daily ceramics, refractory"
+"Huairen","Shuozhou","Shanxi","Ceramics & tiles","1","Northern daily porcelain"
+"Qixian, Jinzhong","Jinzhong","Shanxi","Glass, mirrors & packaging","1","Glassware, stemware"
+"Chongzhou, Chengdu","Chengdu","Sichuan","Furniture","1","Panel furniture, flat-pack"
+"Jiajiang","Leshan","Sichuan","Ceramics & tiles","1","Tiles for western China"
+"Tianjin","Tianjin","Tianjin","Machinery & components","1","Bicycles, e-bikes, frames and forks"
+"Anji","Huzhou","Zhejiang","Furniture","1","Office chairs, seating components"
+"Beilun, Ningbo","Ningbo","Zhejiang","Machinery & components","1","Injection moulding machines, large moulds, die-casting"
+"Cixi, Ningbo","Ningbo","Zhejiang","Electronics & appliances;Machinery & components","2","Small appliances, sockets, plugs | Miniature and small-bore bearings"
+"Datang, Zhuji","Shaoxing","Zhejiang","Textiles & apparel","1","Socks, hosiery"
+"Dongyang, Jinhua","Jinhua","Zhejiang","Furniture","1","Redwood and carved furniture, solid-wood case goods"
+"Haining","Jiaxing","Zhejiang","Textiles & apparel","1","Leather garments"
+"Huangyan, Taizhou","Taizhou","Zhejiang","Plastics & housewares","1","Injection moulds, plastic housewares"
+"Keqiao, Shaoxing","Shaoxing","Zhejiang","Textiles & apparel","1","Woven fabric, prints, dyeing"
+"Lishui","Lishui","Zhejiang","Eyewear, watches & stationery","1","Pens, gift stationery"
+"Longgang, Cangnan","Wenzhou","Zhejiang","Plastics & housewares","1","Woven PP bags, printed packaging film, BOPP lamination"
+"Longgang, Wenzhou","Wenzhou","Zhejiang","Glass, mirrors & packaging","1","Printing, gift boxes, packaging"
+"Longwan, Wenzhou","Wenzhou","Zhejiang","Bath & sanitaryware","1","Faucets, valves, shower sets"
+"Nanxun, Huzhou","Huzhou","Zhejiang","Furniture","1","Engineered flooring, solid wood flooring"
+"Ningbo","Ningbo","Zhejiang","Eyewear, watches & stationery;Lighting;Machinery & components;Plastics & housewares","4","Stationery, office supplies | Outdoor and commercial luminaires | Moulds, injection machines | Engineering plastics, compounds"
+"Ninghai","Ningbo","Zhejiang","Eyewear, watches & stationery","1","Stationery, pens, office goods"
+"Pinghu, Jiaxing","Jiaxing","Zhejiang","Bags & leather;Textiles & apparel;Toys & juvenile","3","Bags and luggage for export | Down jackets, padded outerwear | Strollers, ride-ons, children's vehicles"
+"Pujiang, Jinhua","Jinhua","Zhejiang","Glass, mirrors & packaging","1","Crystal glass, glass beads, art glass"
+"Puyuan, Tongxiang","Jiaxing","Zhejiang","Textiles & apparel","1","Knitwear, sweaters"
+"Qingyuan","Qingyuan","Zhejiang","Home, garden & natural materials","1","Bamboo boards, kitchenware, furniture"
+"Ruian","Ruian","Zhejiang","Machinery & components","1","Auto parts, brake and chassis components"
+"Sanmen, Taizhou","Taizhou","Zhejiang","Textiles & apparel","1","Outdoor shells, softshell jackets, padded coats"
+"Shangyu, Shaoxing","Shaoxing","Zhejiang","Home, garden & natural materials","1","Umbrellas, garden parasols, folding frames"
+"Shengzhou","Shaoxing","Zhejiang","Textiles & apparel","1","Ties, scarves"
+"Shuitou, Pingyang","Wenzhou","Zhejiang","Bags & leather","1","Cowhide, PU leather, finished hides"
+"Taizhou","Taizhou","Zhejiang","Bath & sanitaryware;Machinery & components;Plastics & housewares","3","Smart seats, cistern fittings, injection moulds | Industrial sewing machines, overlockers, needles | Daily plastics, storage, crates"
+"Wenling","Taizhou","Zhejiang","Machinery & components","1","Pumps and motors"
+"Wenling, Taizhou","Taizhou","Zhejiang","Footwear","1","Injection-moulded shoes, PVC slippers, EVA sandals"
+"Wenzhou","Wenzhou","Zhejiang","Eyewear, watches & stationery;Footwear;Hardware, tools & cutlery;Machinery & components","4","Pens, markers, school supplies | Leather shoes, casual | Lighters, razors, locks | Pumps, valves, autoclaves"
+"Wuyi, Jinhua","Jinhua","Zhejiang","Hardware, tools & cutlery","1","Electric tools, steel security doors, copper locks"
+"Xiangshan, Ningbo","Ningbo","Zhejiang","Textiles & apparel","1","Knitted sweaters, flat-knit panels"
+"Yiwu","Jinhua","Zhejiang","Eyewear, watches & stationery","1","Small commodities, accessories, gifts"
+"Yongjia, Wenzhou","Wenzhou","Zhejiang","Machinery & components","1","Centrifugal, submersible and fire pumps, valves, castings"
+"Yongkang","Jinhua","Zhejiang","Hardware, tools & cutlery","1","Power tools, cookware, vacuum flasks"
+"Yueqing, Wenzhou","Wenzhou","Zhejiang","Electronics & appliances","1","Low-voltage electrical, breakers, contactors"
+"Yuhuan","Taizhou","Zhejiang","Eyewear, watches & stationery;Machinery & components","2","Eyewear parts, hinges, temples | Brass valves, fittings"
+"Yunhe","Lishui","Zhejiang","Toys & juvenile","1","Wooden toys, educational sets"
+"Yuyao","Ningbo","Zhejiang","Plastics & housewares","1","Plastics market, moulds, small parts"
+"Zhili, Huzhou","Huzhou","Zhejiang","Textiles & apparel","1","Children's wear"
