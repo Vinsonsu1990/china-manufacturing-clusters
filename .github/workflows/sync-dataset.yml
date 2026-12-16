@@ -5,6 +5,9 @@ name: sync-dataset
 # drifting instead of hand-editing 48 KB of CSV. It also rewrites the counts in
 # README.md from the data itself, because hand-typed totals are how a dataset
 # starts lying about itself.
+#
+# Trigger note: bump this line to force a sync after a site deploy.
+# last: 2026-12-16 v11.43 (191 rows, 169 towns)
 
 on:
   push:
@@ -36,8 +39,8 @@ jobs:
           rows = list(csv.DictReader(open('clusters.csv', encoding='utf-8')))
           towns = list(csv.DictReader(open('towns.csv', encoding='utf-8')))
           assert rows, 'clusters.csv is empty'
-          assert len(rows) >= 190, f'clusters.csv only has {len(rows)} rows'
-          assert len(towns) >= 168, f'towns.csv only has {len(towns)} rows'
+          assert len(rows) >= 191, f'clusters.csv only has {len(rows)} rows'
+          assert len(towns) >= 169, f'towns.csv only has {len(towns)} rows'
           missing = [r['place'] for r in rows if not r['note_url'].strip()]
           assert not missing, f'rows without a note: {missing[:5]}'
           print(f'clusters {len(rows)} rows, towns {len(towns)} rows, every row carries a note')
