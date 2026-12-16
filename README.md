@@ -11,8 +11,8 @@ one link per town to a written profile.
 
 | File | Rows | One row per | Look something up by |
 |---|---|---|---|
-| `clusters.csv` | 126 | cluster × town (a town in two trades appears twice) | "what does Sanitaryware make?" |
-| `towns.csv` | 126 | town (its trades joined with `;`) | "what does Foshan make?" |
+| `clusters.csv` | 190 | cluster × town (a town in two trades appears twice) | "what does Sanitaryware make?" |
+| `towns.csv` | 168 | town (its trades joined with `;`) | "what does Foshan make?" |
 
 The two files hold the same 125 towns from opposite directions, so you can read either
 one by cluster or by town without pivoting.
