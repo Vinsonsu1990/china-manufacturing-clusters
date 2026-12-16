@@ -1,4 +1,4 @@
-# China manufacturing clusters — 190 place-and-trade rows, 168 towns, 15 trades
+# China manufacturing clusters — 191 place-and-trade rows, 169 towns, 15 trades
 
 Which Chinese town makes what — so you can stop searching "China + product + supplier"
 and start with the geography.
@@ -17,8 +17,8 @@ third trade is usually where the paperwork gets thin.
 
 | File | Rows | One row per | Use it for |
 |---|---|---|---|
-| `clusters.csv` | 190 | place **and** trade | filtering by trade, comparing towns inside a trade |
-| `towns.csv` | 168 | place, trades joined with `;` | "what else does this town make?" |
+| `clusters.csv` | 191 | place **and** trade | filtering by trade, comparing towns inside a trade |
+| `towns.csv` | 169 | place, trades joined with `;` | "what else does this town make?" |
 
 ### `clusters.csv`
 
@@ -34,7 +34,7 @@ third trade is usually where the paperwork gets thin.
 | `note_page` | slug of the long note for that town |
 | `note_url` | absolute URL of that note |
 
-Every one of the 190 rows carries a published note — 190 of 190, so `note_page`
+Every one of the 191 rows carries a published note — 191 of 191, so `note_page`
 is never empty. A note is a short read on what the town makes and the document or
 question that decides a dispute there; it is not a supplier list and carries no
 output figures.
