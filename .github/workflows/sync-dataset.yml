@@ -1,0 +1,54 @@
+name: sync-dataset
+
+# The published copy lives at https://vehun.com/datasets/*.csv and is generated
+# from the same source as the site, so this workflow keeps the repository from
+# drifting instead of hand-editing 48 KB of CSV.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-dataset.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the published dataset
+        run: |
+          curl -fsSL --retry 5 --retry-delay 5 https://vehun.com/datasets/clusters.csv -o clusters.csv
+          curl -fsSL --retry 5 --retry-delay 5 https://vehun.com/datasets/towns.csv -o towns.csv
+
+      - name: Verify before committing
+        run: |
+          python3 - <<'PY'
+          import csv
+          rows = list(csv.DictReader(open('clusters.csv', encoding='utf-8')))
+          towns = list(csv.DictReader(open('towns.csv', encoding='utf-8')))
+          assert rows, 'clusters.csv is empty'
+          assert len(rows) >= 190, f'clusters.csv only has {len(rows)} rows'
+          assert len(towns) >= 168, f'towns.csv only has {len(towns)} rows'
+          missing = [r['place'] for r in rows if not r['note_url'].strip()]
+          assert not missing, f'rows without a note: {missing[:5]}'
+          print(f'clusters {len(rows)} rows, towns {len(towns)} rows, all rows carry a note')
+          PY
+
+      - name: Commit if the file changed
+        run: |
+          git config user.name 'vehun-bot'
+          git config user.email 'bot@vehun.com'
+          git add clusters.csv towns.csv
+          if git diff --cached --quiet; then
+            echo 'dataset already current'
+          else
+            git commit -m "dataset: sync from vehun.com/datasets ($(date -u +%Y-%m-%d))"
+            git push
+          fi
