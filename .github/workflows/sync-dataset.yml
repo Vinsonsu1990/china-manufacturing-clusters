@@ -7,7 +7,7 @@ name: sync-dataset
 # starts lying about itself.
 #
 # Trigger note: bump this line to force a sync after a site deploy.
-# last: 2026-12-17 v11.55 (210 rows, 185 towns, 20 trades)
+# last: 2026-12-17 v11.57 (212 rows, 187 towns, 20 trades)
 
 on:
   push:
