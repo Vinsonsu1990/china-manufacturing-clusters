@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: The 904 figures, one table
+    url: https://vehun.com/cluster-figures
+    about: Every sourced number in cluster-figures.csv, grouped by trade, each row naming the body that published it.
+  - name: How each figure was sourced
+    url: https://vehun.com/sources
+    about: Which registers and statistics releases the dataset reads, and where each one stops.
+  - name: Check an 18-character credit code
+    url: https://vehun.com/uscc-check
+    about: Validates a unified social credit code offline in the browser, then reads the register, entity type and province out of the code.
