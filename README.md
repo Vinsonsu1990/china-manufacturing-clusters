@@ -13,12 +13,16 @@ families; Quanzhou seven. Of the 97 cities here, 37 carry more than one trade. A
 quoting on a product the town is *also* known for is a normal case — and the second or
 third trade is usually where the paperwork gets thin.
 
+The same rows, each linked to a long note and to the output figures the local government
+publishes about that cluster, are browsable on [vehun.com/cluster-directory](https://vehun.com/cluster-directory).
+
 ## Files
 
 | File | Rows | One row per | Use it for |
 |---|---|---|---|
 | `clusters.csv` | 216 | place **and** trade | filtering by trade, comparing towns inside a trade |
 | `towns.csv` | 191 | place, trades joined with `;` | "what else does this town make?" |
+| `cluster-figures.csv` | 904 | place, trade and one published figure | quoting a number with the body that published it |
 
 ### `clusters.csv`
 
@@ -36,8 +40,9 @@ third trade is usually where the paperwork gets thin.
 
 Every one of the 216 rows carries a published note — 216 of 216, so `note_page`
 is never empty. A note is a short read on what the town makes and the document or
-question that decides a dispute there; it is not a supplier list and carries no
-output figures.
+question that decides a dispute there; it is not a supplier list. Most notes also
+carry the output numbers the local government publishes about that cluster, which
+are collected separately in `cluster-figures.csv`.
 
 `place` is the producing area as buyers say it — `Shiling, Huadu`, `Fusha, Zhongshan`,
 `Luncang, Nan'an` — not an administrative name you have to decode.
@@ -45,6 +50,31 @@ output figures.
 ### `towns.csv`
 
 `place`, `city`, `province`, `trades` (semicolon separated), `trade_count`, `makes`.
+
+### `cluster-figures.csv`
+
+`cluster-figures.csv` is the numeric layer: 904 figures, each one published by a Chinese
+local government, statistics bureau or industry body about its own cluster — output value,
+share of national output, employment, export value, number of enterprises.
+
+| Column | Meaning |
+|---|---|
+| `family` | product family, matches `trade` in `clusters.csv` |
+| `place` | town, district or county-level city |
+| `province` | provincial-level unit |
+| `cluster` | the note title the figure belongs to |
+| `slug` | note slug, matches `/insights/<slug>` on the site |
+| `figure` | what the number measures, e.g. `Output and share` |
+| `value` | the figure as published, units included |
+| `published_source` | publishing body and month/year |
+| `url` | the page the figure was read from |
+
+Every row carries the body that published it, the month and year of publication, and a
+URL to the page it came from. None of them is our estimate and none is rounded up. Where
+the newest number a county publishes is years old, the year says so instead of the value
+being refreshed.
+
+Rendered as one searchable table: <https://vehun.com/cluster-figures>.
 
 ## Examples
 
@@ -66,12 +96,19 @@ Places that carry more than one trade:
 awk -F'","' 'NR>1 && $5>1 {print $1" — "$5" trades: "$4}' towns.csv
 ```
 
+Every published figure above CNY 50 billion:
+
+```bash
+grep -i 'billion' cluster-figures.csv | head
+```
+
 ## What this is not
 
 - Not a supplier list. A town appears because a trade is concentrated there, not because
   every factory in it is equivalent.
-- Not a ranking, and it carries no output values. A province with more rows simply has
-  more towns we could fix at town or district level.
+- Not a ranking. A province with more rows simply has more towns we could fix at town or
+  district level, and a figure appears because a government published it, not because the
+  cluster is large.
 - Not a quality signal. Inside most of these towns the spread between two factories is
   wider than the spread between two towns.
 
@@ -80,7 +117,8 @@ awk -F'","' 'NR>1 && $5>1 {print $1" — "$5" trades: "$4}' towns.csv
 Compiled from public material: the MIIT national lists of specialised SME industrial
 clusters (batches 2022–2025), named production regions published by the China National
 Light Industry Council, and provincial and municipal industry disclosures. Rows are kept
-only where a place could be fixed at town or district level. Corrections welcome as an
-issue.
+only where a place could be fixed at town or district level. Each figure in
+`cluster-figures.csv` names its own publisher and links to the page it was read from.
+Corrections welcome as an issue.
 
 Data: CC BY 4.0, attribution "VEHUN (vehun.com)". Code: MIT.
