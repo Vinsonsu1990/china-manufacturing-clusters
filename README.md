@@ -23,7 +23,7 @@ publishes about that cluster, are browsable on [vehun.com/cluster-directory](htt
 | `clusters.csv` | 216 | place **and** trade | filtering by trade, comparing towns inside a trade |
 | `towns.csv` | 191 | place, trades joined with `;` | "what else does this town make?" |
 | `cluster-figures.csv` | 904 | place, trade and one published figure | quoting a number with the body that published it |
-| `cluster-summary.csv` | 20 | product family | the whole dataset in twenty lines |
+| `cluster-summary.csv` | 20 | product family | the whole dataset in twenty lines, with a citation link per family |
 
 ### `clusters.csv`
 
@@ -75,18 +75,24 @@ URL to the page it came from. None of them is our estimate and none is rounded u
 the newest number a county publishes is years old, the year says so instead of the value
 being refreshed.
 
-Rendered as one searchable table: <https://vehun.com/cluster-figures>.
+Rendered as one searchable table: <https://vehun.com/cluster-figures> — one section and
+one anchor per family, so a footnote can point at a single trade instead of the page.
 
 ### `cluster-summary.csv`
 
 20 rows — one per product family — for the reader who wants the shape of the dataset
 before opening 293 KB of it: `family`, `clusters`, `places`, `provinces`, `figures`,
-`earliest_year`, `latest_year`, `share_of_clusters_pct`.
+`earliest_year`, `latest_year`, `share_of_clusters_pct`, `anchor`.
 
 The two year columns are read out of the values and publisher strings themselves, so they
 answer the question a citation usually raises: how far back does the published evidence
 for this trade actually run. Some run to 1992; the newest family has nothing older than 2025.
 That range is visible in twenty lines and invisible in nine hundred.
+
+`anchor` is the absolute URL of that family's section on the figures page —
+e.g. <https://vehun.com/cluster-figures#family-machinery-components> — so this file can
+be used as an index of citations rather than just a summary: find the family, follow the
+link, quote the row.
 
 ## Examples
 
