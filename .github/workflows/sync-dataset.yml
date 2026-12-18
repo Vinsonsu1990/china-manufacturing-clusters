@@ -7,7 +7,7 @@ name: sync-dataset
 # starts lying about itself.
 #
 # Trigger note: bump this line to force a sync after a site deploy.
-# last: 2026-12-18 v11.116 (216 rows, 191 towns, 904 figures, 20 families, rowline on 215 notes)
+# last: 2026-12-18 v11.118 (216 rows, 191 towns, 904 figures, 20 families, anchor column)
 
 on:
   push:
@@ -53,7 +53,10 @@ jobs:
           assert len(fams) == len({r['trade'] for r in rows}), \
               f'summary has {len(fams)} families, clusters.csv has {len({r["trade"] for r in rows})}'
           assert sum(int(r['figures']) for r in fams) == len(figs), 'summary figure count does not add up'
-          print(f'clusters {len(rows)}, towns {len(towns)}, figures {len(figs)}, families {len(fams)} — every row sourced')
+          badanchor = [r['family'] for r in fams
+                       if not r['anchor'].startswith('https://vehun.com/cluster-figures#family-')]
+          assert not badanchor, f'families without a working citation anchor: {badanchor[:5]}'
+          print(f'clusters {len(rows)}, towns {len(towns)}, figures {len(figs)}, families {len(fams)} — every row sourced, every family anchored')
           PY
 
       - name: Align README counts with the data
@@ -83,13 +86,12 @@ jobs:
                         f'Every one of the {n} rows carries a published note — {n} of {n}', text, count=1)
           text = re.sub(r'is the numeric layer: \d+ figures',
                         f'is the numeric layer: {n_fig} figures', text, count=1)
-          text = re.sub(r'^Twenty rows — one per product family',
+          text = re.sub(r'^(?:Twenty|\d+) rows — one per product family',
                         f'{n_fam} rows — one per product family', text, count=1, flags=re.M)
-          old_years = sorted(int(r['earliest_year']) for r in fams if r['earliest_year'].strip())
-          if old_years:
-            text = re.sub(r'Some run to \d{4}; one family has nothing older than \d{4}\.',
-                          f'Some run to {old_years[0]}; the newest family has nothing older than '
-                          f'{max(int(r["earliest_year"]) for r in fams if r["earliest_year"].strip())}.',
+          years = sorted(int(r['earliest_year']) for r in fams if r['earliest_year'].strip())
+          if years:
+            text = re.sub(r'Some run to \d{4}; (?:one|the newest) family has nothing older than \d{4}\.',
+                          f'Some run to {years[0]}; the newest family has nothing older than {years[-1]}.',
                           text, count=1)
           open('README.md', 'w', encoding='utf-8').write(text)
           print(f'README aligned: {n} rows, {m} towns, {n_fig} figures, {n_fam} families')
