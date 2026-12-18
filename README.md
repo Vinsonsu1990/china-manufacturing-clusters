@@ -16,6 +16,21 @@ third trade is usually where the paperwork gets thin.
 The same rows, each linked to a long note and to the output figures the local government
 publishes about that cluster, are browsable on [vehun.com/cluster-directory](https://vehun.com/cluster-directory).
 
+## Download
+
+The same four files are served from the site as `text/csv`, byte for byte identical to the
+copies in this repository — cite whichever is more convenient for the reader:
+
+| Direct URL | Bytes |
+|---|---|
+| <https://vehun.com/datasets/clusters.csv> | 71,411 |
+| <https://vehun.com/datasets/towns.csv> | 35,886 |
+| <https://vehun.com/datasets/cluster-figures.csv> | 293,004 |
+| <https://vehun.com/datasets/cluster-summary.csv> | 2,574 |
+
+Rendered as one searchable table, one section and one anchor per trade:
+<https://vehun.com/cluster-figures>.
+
 ## Files
 
 | File | Rows | One row per | Use it for |
