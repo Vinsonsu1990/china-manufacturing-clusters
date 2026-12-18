@@ -23,6 +23,7 @@ publishes about that cluster, are browsable on [vehun.com/cluster-directory](htt
 | `clusters.csv` | 216 | place **and** trade | filtering by trade, comparing towns inside a trade |
 | `towns.csv` | 191 | place, trades joined with `;` | "what else does this town make?" |
 | `cluster-figures.csv` | 904 | place, trade and one published figure | quoting a number with the body that published it |
+| `cluster-summary.csv` | 20 | product family | the whole dataset in twenty lines |
 
 ### `clusters.csv`
 
@@ -76,6 +77,17 @@ being refreshed.
 
 Rendered as one searchable table: <https://vehun.com/cluster-figures>.
 
+### `cluster-summary.csv`
+
+Twenty rows — one per product family — for the reader who wants the shape of the dataset
+before opening 293 KB of it: `family`, `clusters`, `places`, `provinces`, `figures`,
+`earliest_year`, `latest_year`, `share_of_clusters_pct`.
+
+The two year columns are read out of the values and publisher strings themselves, so they
+answer the question a citation usually raises: how far back does the published evidence
+for this trade actually run. Some run to 2001; one family has nothing older than 2025.
+That range is visible in twenty lines and invisible in nine hundred.
+
 ## Examples
 
 Every trade Foshan hosts:
@@ -96,10 +108,10 @@ Places that carry more than one trade:
 awk -F'","' 'NR>1 && $5>1 {print $1" — "$5" trades: "$4}' towns.csv
 ```
 
-Every published figure above CNY 50 billion:
+The families with the most published figures:
 
 ```bash
-grep -i 'billion' cluster-figures.csv | head
+sort -t',' -k5 -nr cluster-summary.csv | head -5
 ```
 
 ## What this is not
