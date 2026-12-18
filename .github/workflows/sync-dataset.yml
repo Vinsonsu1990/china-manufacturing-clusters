@@ -7,7 +7,7 @@ name: sync-dataset
 # starts lying about itself.
 #
 # Trigger note: bump this line to force a sync after a site deploy.
-# last: 2026-12-18 v11.65 (216 rows, 191 towns, 20 trades, rowline on 215 notes)
+# last: 2026-12-18 v11.115 (216 rows, 191 towns, 20 trades, 904 figures, rowline on 215 notes)
 
 on:
   push:
@@ -31,6 +31,7 @@ jobs:
         run: |
           curl -fsSL --retry 5 --retry-delay 5 https://vehun.com/datasets/clusters.csv -o clusters.csv
           curl -fsSL --retry 5 --retry-delay 5 https://vehun.com/datasets/towns.csv -o towns.csv
+          curl -fsSL --retry 5 --retry-delay 5 https://vehun.com/datasets/cluster-figures.csv -o cluster-figures.csv
 
       - name: Verify before committing
         run: |
@@ -38,12 +39,17 @@ jobs:
           import csv
           rows = list(csv.DictReader(open('clusters.csv', encoding='utf-8')))
           towns = list(csv.DictReader(open('towns.csv', encoding='utf-8')))
+          figs = list(csv.DictReader(open('cluster-figures.csv', encoding='utf-8')))
           assert rows, 'clusters.csv is empty'
           assert len(rows) >= 191, f'clusters.csv only has {len(rows)} rows'
           assert len(towns) >= 169, f'towns.csv only has {len(towns)} rows'
           missing = [r['place'] for r in rows if not r['note_url'].strip()]
           assert not missing, f'rows without a note: {missing[:5]}'
-          print(f'clusters {len(rows)} rows, towns {len(towns)} rows, every row carries a note')
+          assert len(figs) >= 800, f'cluster-figures.csv only has {len(figs)} rows'
+          unsourced = [r['slug'] for r in figs if not (r['url'].strip() and r['published_source'].strip())]
+          assert not unsourced, f'figures without a source: {unsourced[:5]}'
+          print(f'clusters {len(rows)} rows, towns {len(towns)} rows, figures {len(figs)} rows, '
+                f'every row carries a note and a source')
           PY
 
       - name: Align README counts with the data
@@ -52,7 +58,8 @@ jobs:
           import csv, re
           rows = list(csv.DictReader(open('clusters.csv', encoding='utf-8')))
           towns = list(csv.DictReader(open('towns.csv', encoding='utf-8')))
-          n, m = len(rows), len(towns)
+          figs = list(csv.DictReader(open('cluster-figures.csv', encoding='utf-8')))
+          n, m, n_fig = len(rows), len(towns), len(figs)
           n_cities = len({r['city'] for r in rows})
           n_trades = len({r['trade'] for r in rows})
           multi = len({r['city'] for r in rows
@@ -63,19 +70,22 @@ jobs:
                         text, count=1, flags=re.M)
           text = re.sub(r'^(\| `clusters\.csv` \| )\d+', rf'\g<1>{n}', text, count=1, flags=re.M)
           text = re.sub(r'^(\| `towns\.csv` \| )\d+', rf'\g<1>{m}', text, count=1, flags=re.M)
+          text = re.sub(r'^(\| `cluster-figures\.csv` \| )\d+', rf'\g<1>{n_fig}', text, count=1, flags=re.M)
           text = re.sub(r'Of the \d+ cities here, \d+ carry more than one trade',
                         f'Of the {n_cities} cities here, {multi} carry more than one trade', text, count=1)
           text = re.sub(r'Every one of the \d+ rows carries a published note — \d+ of \d+',
                         f'Every one of the {n} rows carries a published note — {n} of {n}', text, count=1)
+          text = re.sub(r'is the numeric layer: \d+ figures',
+                        f'is the numeric layer: {n_fig} figures', text, count=1)
           open('README.md', 'w', encoding='utf-8').write(text)
-          print(f'README aligned: {n} rows, {m} towns, {n_cities} cities, {n_trades} trades')
+          print(f'README aligned: {n} rows, {m} towns, {n_cities} cities, {n_trades} trades, {n_fig} figures')
           PY
 
       - name: Commit if anything changed
         run: |
           git config user.name 'vehun-bot'
           git config user.email 'bot@vehun.com'
-          git add clusters.csv towns.csv README.md
+          git add clusters.csv towns.csv cluster-figures.csv README.md
           if git diff --cached --quiet; then
             echo 'dataset already current'
           else
