@@ -1,0 +1,60 @@
+name: Data correction
+description: A figure, place, trade or link in this dataset is wrong, stale or mis-attributed.
+title: "[correction] <family> — <place>"
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you — corrections are the point of a dataset like this.
+
+        One row per issue is easiest to act on. If you have five, please open five; a
+        wrong figure and a wrong place get fixed by different checks.
+
+        A corrected number needs a page we can open. Where the newest number a county
+        publishes is years old, the dataset keeps the old year rather than refreshing the
+        value — so "this is out of date" is only a correction if there is a newer
+        published number behind it.
+  - type: dropdown
+    id: file
+    attributes:
+      label: Which file
+      options:
+        - cluster-figures.csv (a published number)
+        - clusters.csv (a place and trade row)
+        - towns.csv (a town's trades)
+        - cluster-summary.csv (family totals)
+        - A note on the site (vehun.com/insights/...)
+    validations:
+      required: true
+  - type: input
+    id: row
+    attributes:
+      label: The row as it stands
+      description: Paste the current line, or give the family and place if that is easier.
+      placeholder: Bath & sanitaryware — Chaozhou, Guangdong — Output value 2023, ...
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What it should say, and why
+      description: The corrected value, or the corrected place name, and what is wrong with the current one.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: The page the corrected value comes from
+      description: A URL that opens. A figure with no publishing body and no URL cannot be added to this file.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: publisher
+    attributes:
+      label: Who published it, and when
+      description: Office, statistics bureau or industry body, plus the month and year of publication.
+      placeholder: Chaozhou Statistics Bureau, Statistical Communiqué 2024, published March 2025
+    validations:
+      required: true
