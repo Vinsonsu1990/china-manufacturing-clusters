@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset, cite the version you used. A DOI will be added here once the archive is registered; until then the repository URL is the stable locator."
+message: "If you use this dataset, cite the version you used. The archived version carries DOI 10.5281/zenodo.25391933."
 title: "China manufacturing clusters: place, trade, published output figures"
 abstract: >-
   216 place-and-trade rows covering 191 towns in 20 product families, each row
@@ -15,6 +15,11 @@ authors:
     given-names: "Vinson"
     affiliation: "VEHUN (SINOCSW), Guangdong Zhaoyi Home Technology Co., Ltd."
     alias: "Vinsonsu1990"
+doi: "10.5281/zenodo.25391933"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25391933"
+    description: "Zenodo archive of version 2026.12"
 repository-code: "https://github.com/Vinsonsu1990/china-manufacturing-clusters"
 url: "https://vehun.com/cluster-directory"
 license: CC-BY-4.0
@@ -25,5 +30,5 @@ keywords:
   - supplier verification
   - regional economics
   - open data
-date-released: 2026-12-18
+date-released: 2026-12-19
 version: "2026.12"
