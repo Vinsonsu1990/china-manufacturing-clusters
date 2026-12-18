@@ -1,0 +1,51 @@
+name: Coverage request
+description: A town or trade that should be in this dataset but is not.
+title: "[coverage] <place> — <trade>"
+labels: ["coverage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The dataset keeps a row only where the producing area could be fixed at town or
+        district level, and it keeps the second and third trade of a town only where
+        there is published evidence for it. That is why 191 towns carry 216 rows.
+
+        So the useful request is specific: which town, which trade, and what public
+        document places that trade there.
+  - type: input
+    id: place
+    attributes:
+      label: The place
+      description: Town, district or county-level city, with the prefecture-level city it belongs to.
+      placeholder: Luncang, Nan'an, Fujian
+    validations:
+      required: true
+  - type: input
+    id: trade
+    attributes:
+      label: The trade
+      description: A product family as named in clusters.csv, or the closest one.
+      placeholder: Bath & sanitaryware
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What places this trade in that town
+      description: A government list, a statistics bureau release, an industry association page — anything that names both the place and the trade.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: URL of that document
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters for a buyer
+      description: Optional. The document or question that decides a dispute in this trade is what each row is for, so a sentence on that is more useful than a sentence on size.
+    validations:
+      required: false
