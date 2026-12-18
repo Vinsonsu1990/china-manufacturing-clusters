@@ -79,13 +79,13 @@ Rendered as one searchable table: <https://vehun.com/cluster-figures>.
 
 ### `cluster-summary.csv`
 
-Twenty rows — one per product family — for the reader who wants the shape of the dataset
+20 rows — one per product family — for the reader who wants the shape of the dataset
 before opening 293 KB of it: `family`, `clusters`, `places`, `provinces`, `figures`,
 `earliest_year`, `latest_year`, `share_of_clusters_pct`.
 
 The two year columns are read out of the values and publisher strings themselves, so they
 answer the question a citation usually raises: how far back does the published evidence
-for this trade actually run. Some run to 2001; one family has nothing older than 2025.
+for this trade actually run. Some run to 1992; the newest family has nothing older than 2025.
 That range is visible in twenty lines and invisible in nine hundred.
 
 ## Examples
