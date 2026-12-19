@@ -145,6 +145,14 @@ sort -t',' -k5 -nr cluster-summary.csv | head -5
 - Not a quality signal. Inside most of these towns the spread between two factories is
   wider than the spread between two towns.
 
+## Checking one company, not the town
+
+A town tells you where a trade is concentrated. It does not tell you whether the company
+holding the quotation is the entity you think it is. [`docs/check-a-chinese-supplier.md`](docs/check-a-chinese-supplier.md)
+is the buyer-facing note on that second question: the 18 characters of the unified social
+credit code, the four fields that have to agree across licence, invoice and contract, and
+what the scope of business does not prove. The working lookup is <https://vehun.com/uscc-check>.
+
 ## Source and licence
 
 Compiled from public material: the MIIT national lists of specialised SME industrial
