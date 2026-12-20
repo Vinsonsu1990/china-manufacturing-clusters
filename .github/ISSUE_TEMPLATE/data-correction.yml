@@ -1,0 +1,60 @@
+name: Data correction
+description: A place, trade or published figure in this dataset is wrong, missing or out of date
+ title: "[correction] <place> — <what is wrong>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking a row. Every figure in `cluster-figures.csv` names the body that published it and links to the page it was read from, so a correction is easiest to accept when it comes with the same: a publisher, a month/year and a URL.
+
+        This form is for the data, not for a supplier. For a company-level check see <https://vehun.com/uscc-check>.
+  - type: dropdown
+    id: file
+    attributes:
+      label: Which file
+      options:
+        - clusters.csv (place + trade rows)
+        - towns.csv (one row per place)
+        - cluster-figures.csv (one row per published figure)
+        - cluster-summary.csv (one row per family)
+        - docs/check-a-chinese-supplier.md
+    validations:
+      required: true
+  - type: input
+    id: row
+    attributes:
+      label: Which row
+      description: Place and trade, or place and figure, as they appear in the file. e.g. "Foshan / Bath & sanitaryware" or "Zhongshan, Xiaolan / Lighting — Output value"
+      placeholder: Foshan / Bath & sanitaryware
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: One row per issue. Say what the file states now and what it should state.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Published source URL
+      description: The page the corrected value or place name comes from. Government, statistics bureau or named industry body; not a directory site or a supplier's own page.
+      placeholder: https://...
+    validations:
+      required: false
+  - type: input
+    id: publisher
+    attributes:
+      label: Publisher and month/year
+      description: Who published it and when, as you would write it in a footnote.
+      placeholder: Foshan Statistics Bureau, 2024
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Optional. Attribution you want used, or context on why the current row is wrong.
+    validations:
+      required: false
