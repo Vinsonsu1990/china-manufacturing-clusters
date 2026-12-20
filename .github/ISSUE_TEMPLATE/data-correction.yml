@@ -1,11 +1,11 @@
 name: Data correction
 description: A place, trade or published figure in this dataset is wrong, missing or out of date
- title: "[correction] <place> — <what is wrong>"
+title: "[correction] <place> — <what is wrong>"
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for checking a row. Every figure in `cluster-figures.csv` names the body that published it and links to the page it was read from, so a correction is easiest to accept when it comes with the same: a publisher, a month/year and a URL.
+        Every figure in `cluster-figures.csv` names the body that published it and links to the page it was read from, so a correction is easiest to accept when it comes with the same: a publisher, a month/year and a URL.
 
         This form is for the data, not for a supplier. For a company-level check see <https://vehun.com/uscc-check>.
   - type: dropdown
@@ -24,7 +24,7 @@ body:
     id: row
     attributes:
       label: Which row
-      description: Place and trade, or place and figure, as they appear in the file. e.g. "Foshan / Bath & sanitaryware" or "Zhongshan, Xiaolan / Lighting — Output value"
+      description: 'Place and trade, or place and figure, as they appear in the file. e.g. "Foshan / Bath & sanitaryware" or "Xiaolan, Zhongshan / Lighting - Output value"'
       placeholder: Foshan / Bath & sanitaryware
     validations:
       required: true
