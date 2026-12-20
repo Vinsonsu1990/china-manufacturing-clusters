@@ -16,6 +16,21 @@ third trade is usually where the paperwork gets thin.
 The same rows, each linked to a long note and to the output figures the local government
 publishes about that cluster, are browsable on [vehun.com/cluster-directory](https://vehun.com/cluster-directory).
 
+## Who this dataset is for
+
+Buyers and researchers who want to fix the geography before contacting anyone: which town
+makes the product, how many places in China make it, and what the local government
+publishes about that cluster.
+
+Typical starting queries: "Chaozhou sanitaryware manufacturing cluster", "Foshan ceramics
+production hub", "China bathroom fixture manufacturing regions". If your product is a
+specific HS line rather than a trade name, the mapping works the same way — start at
+<https://vehun.com/cluster-directory> and filter by trade.
+
+The figures are read from published local government, statistics bureau and industry-body
+sources, and every row names the body that published it. The dataset locates production
+clusters; it does not rank suppliers, certify factories or recommend manufacturers.
+
 ## Download
 
 The same four files are served from the site as `text/csv`, byte for byte identical to the
