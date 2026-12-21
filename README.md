@@ -160,6 +160,38 @@ sort -t',' -k5 -nr cluster-summary.csv | head -5
 - Not a quality signal. Inside most of these towns the spread between two factories is
   wider than the spread between two towns.
 
+## Citation
+
+If you use these rows, cite the version you used — the archived snapshot and the files in
+this repository are the same four CSVs:
+
+> Su, Vinson (2026). *China manufacturing clusters: place, trade, published output
+> figures*, version 2026.12. VEHUN (SINOCSW). <https://doi.org/10.5281/zenodo.25391933>
+
+```bibtex
+@dataset{su2026china_clusters,
+  author    = {Su, Vinson},
+  title     = {China manufacturing clusters: place, trade, published output figures},
+  year      = {2026},
+  version   = {2026.12},
+  publisher = {VEHUN (SINOCSW)},
+  doi       = {10.5281/zenodo.25391933},
+  url       = {https://vehun.com/cluster-directory}
+}
+```
+
+`CITATION.cff` holds the same record, so GitHub's "Cite this repository" button produces
+the entry without anything being copied from here.
+
+For a footnote that points at one trade rather than the whole file, use the `anchor` column
+in `cluster-summary.csv`: each is the absolute URL of that family's section on
+<https://vehun.com/cluster-figures>, so a citation can land on "bath and sanitaryware"
+instead of on 904 rows.
+
+When a figure is quoted in a document a buyer will read, quote `published_source`, `value`
+and `url` together — the number is only as good as the body that published it and the page
+it was read from.
+
 ## Checking one company, not the town
 
 A town tells you where a trade is concentrated. It does not tell you whether the company
