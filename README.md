@@ -153,12 +153,12 @@ sort -t',' -k5 -nr cluster-summary.csv | head -5
 ## What this is not
 
 - Not a supplier list. A town appears because a trade is concentrated there, not because
-  every factory in it is equivalent.
+every factory in it is equivalent.
 - Not a ranking. A province with more rows simply has more towns we could fix at town or
-  district level, and a figure appears because a government published it, not because the
-  cluster is large.
+district level, and a figure appears because a government published it, not because the
+cluster is large.
 - Not a quality signal. Inside most of these towns the spread between two factories is
-  wider than the spread between two towns.
+wider than the spread between two towns.
 
 ## Citation
 
@@ -182,6 +182,10 @@ this repository are the same four CSVs:
 
 `CITATION.cff` holds the same record, so GitHub's "Cite this repository" button produces
 the entry without anything being copied from here.
+
+[`docs/citation.md`](docs/citation.md) is the longer version of this section: how to cite
+one trade rather than the whole file, and the archived snapshots to quote when a URL has
+to stay fixed.
 
 For a footnote that points at one trade rather than the whole file, use the `anchor` column
 in `cluster-summary.csv`: each is the absolute URL of that family's section on
