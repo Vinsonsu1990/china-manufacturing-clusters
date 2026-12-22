@@ -1,0 +1,123 @@
+{
+  "profile": "data-package",
+  "name": "china-manufacturing-clusters",
+  "title": "China manufacturing clusters: place, trade, published output figures",
+  "description": "216 place-and-trade rows covering 191 towns and 20 product families, plus 904 output figures each naming the Chinese government or industry body that published it. One row per town and trade, so a reader can see which town makes what and which towns make more than one thing. Not a supplier list and not a ranking.",
+  "homepage": "https://vehun.com/cluster-directory",
+  "version": "2026.12",
+  "created": "2026-12-18",
+  "keywords": [
+    "china manufacturing clusters",
+    "industrial clusters",
+    "sourcing geography",
+    "production regions",
+    "regional statistics",
+    "supply chain"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Vinson Su",
+      "role": "author",
+      "organization": "VEHUN"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MIIT national lists of specialised SME industrial clusters (2022-2025), named production regions published by the China National Light Industry Council, and provincial and municipal industry disclosures; every figure row carries its own publisher and URL",
+      "path": "https://vehun.com/cluster-figures"
+    }
+  ],
+  "resources": [
+    {
+      "name": "clusters",
+      "path": "clusters.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per place and trade (216 rows).",
+      "schema": {
+        "fields": [
+          { "name": "trade", "type": "string", "description": "Product family, e.g. Bath & sanitaryware" },
+          { "name": "trade_slug", "type": "string", "description": "Family slug, matches /clusters/<slug> on vehun.com" },
+          { "name": "place", "type": "string", "description": "Town, district or county-level city as buyers name it" },
+          { "name": "city", "type": "string", "description": "Prefecture-level city the place belongs to" },
+          { "name": "province", "type": "string", "description": "Provincial-level unit" },
+          { "name": "makes", "type": "string", "description": "What is produced there, in plain terms" },
+          { "name": "check", "type": "string", "description": "The one document or question that decides a dispute in that trade" },
+          { "name": "note_page", "type": "string", "description": "Slug of the long note for that town" },
+          { "name": "note_url", "type": "string", "description": "Absolute URL of that note" }
+        ],
+        "primaryKey": ["trade", "place"]
+      }
+    },
+    {
+      "name": "towns",
+      "path": "towns.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per place (191 rows), trades joined with a semicolon.",
+      "schema": {
+        "fields": [
+          { "name": "place", "type": "string" },
+          { "name": "city", "type": "string" },
+          { "name": "province", "type": "string" },
+          { "name": "trades", "type": "string", "description": "Semicolon-separated product families made in this place" },
+          { "name": "trade_count", "type": "integer" },
+          { "name": "makes", "type": "string" }
+        ],
+        "primaryKey": ["place"]
+      }
+    },
+    {
+      "name": "cluster-figures",
+      "path": "cluster-figures.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per place, trade and published figure (904 rows). Each row names the publishing body and links to the page it was read from; no value is an estimate.",
+      "schema": {
+        "fields": [
+          { "name": "family", "type": "string", "description": "Product family, matches trade in clusters.csv" },
+          { "name": "place", "type": "string" },
+          { "name": "province", "type": "string" },
+          { "name": "cluster", "type": "string", "description": "Title of the note the figure belongs to" },
+          { "name": "slug", "type": "string", "description": "Note slug, matches /insights/<slug> on vehun.com" },
+          { "name": "figure", "type": "string", "description": "What the number measures, e.g. Output and share" },
+          { "name": "value", "type": "string", "description": "The figure as published, units included" },
+          { "name": "published_source", "type": "string", "description": "Publishing body and month/year" },
+          { "name": "url", "type": "string", "description": "Page the figure was read from" }
+        ]
+      }
+    },
+    {
+      "name": "cluster-summary",
+      "path": "cluster-summary.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per product family (20 rows), with the year range of the published evidence and the absolute URL of that family's section on the figures page.",
+      "schema": {
+        "fields": [
+          { "name": "family", "type": "string" },
+          { "name": "clusters", "type": "integer" },
+          { "name": "places", "type": "integer" },
+          { "name": "provinces", "type": "integer" },
+          { "name": "figures", "type": "integer" },
+          { "name": "earliest_year", "type": "integer" },
+          { "name": "latest_year", "type": "integer" },
+          { "name": "share_of_clusters_pct", "type": "number" },
+          { "name": "anchor", "type": "string", "description": "Absolute URL of the family section on https://vehun.com/cluster-figures" }
+        ],
+        "primaryKey": ["family"]
+      }
+    }
+  ]
+}
