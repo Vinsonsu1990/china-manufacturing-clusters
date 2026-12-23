@@ -43,6 +43,10 @@ copies in this repository — cite whichever is more convenient for the reader:
 | <https://vehun.com/datasets/cluster-figures.csv> | 293,004 |
 | <https://vehun.com/datasets/cluster-summary.csv> | 2,574 |
 
+The archived release (v2026.12.1, see [Citation](#citation)) also ships a two-page
+`vehun-dataset-data-descriptor.pdf`: what one row counts as, coverage, the MD5 of each CSV
+and the citation format — read that before reusing the numbers in an evaluation.
+
 Rendered as one searchable table, one section and one anchor per trade:
 <https://vehun.com/cluster-figures>.
 
@@ -163,22 +167,30 @@ wider than the spread between two towns.
 ## Citation
 
 If you use these rows, cite the version you used — the archived snapshot and the files in
-this repository are the same four CSVs:
+this repository are the same four CSVs, plus a two-page data descriptor. The DOI below is
+the **concept DOI**: it always resolves to the newest archived version, so a citation does
+not go stale when the data is re-released.
 
 > Su, Vinson (2026). *China manufacturing clusters: place, trade, published output
-> figures*, version 2026.12. VEHUN (SINOCSW). <https://doi.org/10.5281/zenodo.25391933>
+> figures*, version 2026.12.1. VEHUN (SINOCSW). <https://doi.org/10.5281/zenodo.25391932>
 
 ```bibtex
 @dataset{su2026china_clusters,
   author    = {Su, Vinson},
   title     = {China manufacturing clusters: place, trade, published output figures},
   year      = {2026},
-  version   = {2026.12},
+  version   = {2026.12.1},
   publisher = {VEHUN (SINOCSW)},
-  doi       = {10.5281/zenodo.25391933},
+  doi       = {10.5281/zenodo.25391932},
+  note      = {Concept DOI: resolves to the latest archived version},
   url       = {https://vehun.com/cluster-directory}
 }
 ```
+
+Version 2026.12.1 (archived 2026-12-23) adds `vehun-dataset-data-descriptor.pdf` on top of
+the four CSVs: what one row counts as, the 191 places / 20 families / 904 figures coverage,
+the MD5 of each CSV, and the format to quote in a footnote. Version 2026.12 cited the same
+files without that descriptor.
 
 `CITATION.cff` holds the same record, so GitHub's "Cite this repository" button produces
 the entry without anything being copied from here.
