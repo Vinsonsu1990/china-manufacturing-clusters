@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset, cite the version you used. The archived version carries DOI 10.5281/zenodo.25391933."
+message: "If you use this dataset, cite the version you used. The DOI below is the all-versions DOI, so it always resolves to the newest archive; the current version is 2026.12.1 (Zenodo record 25576722)."
 title: "China manufacturing clusters: place, trade, published output figures"
 abstract: >-
   216 place-and-trade rows covering 191 towns in 20 product families, each row
@@ -8,18 +8,26 @@ abstract: >-
   local governments, statistics bureaus and industry bodies about their own
   clusters, each with the publishing body, month and year, and a link to the
   source page. No estimates and no rounding: where the newest published number
-  is years old, the year says so.
+  is years old, the year says so. A 2-page data descriptor in the archive states
+  the unit of record, what the figures do not cover, the MD5 of each file and the
+  citation to use.
 type: dataset
 authors:
   - family-names: "Su"
     given-names: "Vinson"
     affiliation: "VEHUN (SINOCSW), Guangdong Zhaoyi Home Technology Co., Ltd."
     alias: "Vinsonsu1990"
-doi: "10.5281/zenodo.25391933"
+doi: "10.5281/zenodo.25391932"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25391932"
+    description: "Zenodo all-versions DOI - always resolves to the newest archived version"
+  - type: doi
+    value: "10.5281/zenodo.25576722"
+    description: "Zenodo archive of version 2026.12.1 - the four CSVs plus a 2-page data descriptor PDF"
+  - type: doi
     value: "10.5281/zenodo.25391933"
-    description: "Zenodo archive of version 2026.12"
+    description: "Zenodo archive of version 2026.12 - the four CSVs only"
 repository-code: "https://github.com/Vinsonsu1990/china-manufacturing-clusters"
 url: "https://vehun.com/cluster-directory"
 license: CC-BY-4.0
@@ -30,5 +38,5 @@ keywords:
   - supplier verification
   - regional economics
   - open data
-date-released: 2026-12-19
-version: "2026.12"
+date-released: 2026-12-23
+version: "2026.12.1"
