@@ -15,6 +15,7 @@ type: dataset
 authors:
   - family-names: "Su"
     given-names: "Vinson"
+    orcid: "https://orcid.org/0009-0004-3071-1935"
     affiliation: "VEHUN (SINOCSW), Guangdong Zhaoyi Home Technology Co., Ltd."
     alias: "Vinsonsu1990"
 doi: "10.5281/zenodo.25391932"
