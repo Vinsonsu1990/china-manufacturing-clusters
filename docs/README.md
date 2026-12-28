@@ -6,6 +6,7 @@ Short notes that back the files in the repository root. Nothing here is required
 |---|---|
 | [`dataset-card.md`](dataset-card.md) | What this dataset counts, what it leaves out, where the numbers come from, known limits, versioning and correction |
 | [`citation.md`](citation.md) | How to cite the dataset, how to cite one product family rather than the whole file, the archived snapshots to quote when a URL has to stay fixed |
+| [`corrections.md`](corrections.md) | What a correction can fix (figure, attribution, date, place), what is deliberately refused (estimates, silent refreshes, supplier additions), and how old the published evidence behind the 904 figures actually is, year by year |
 | [`tariff-headings.md`](tariff-headings.md) | How a trade family relates to a customs heading, where the two axes do not line up (Bath & sanitaryware alone reaches HS 6910, HS 8481.80 and furniture), and the heading pages behind that |
 | [`check-a-chinese-supplier.md`](check-a-chinese-supplier.md) | The second question after geography: whether the company holding a quotation is the entity you think it is (18-character unified social credit code, four fields that must agree, what the scope of business does not prove) |
 
@@ -20,5 +21,7 @@ Short notes that back the files in the repository root. Nothing here is required
 ## Corrections
 
 Data corrections go through the structured issue form (`.github/ISSUE_TEMPLATE/data-correction.yml`): file, row (place and family), what is wrong, publishing source URL, publisher and month. A correction that cannot name a publishing body is not applied, because the dataset's only claim is that a body published each number.
+
+The rules behind that — the four things a correction can fix, what is refused and why, and how old the published evidence is for each source year — are in [`corrections.md`](corrections.md).
 
 Company-level checks are a different question and belong at <https://vehun.com/uscc-check>, not in a data-correction issue.
