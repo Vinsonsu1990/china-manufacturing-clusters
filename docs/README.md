@@ -6,6 +6,7 @@ Short notes that back the files in the repository root. Nothing here is required
 |---|---|
 | [`dataset-card.md`](dataset-card.md) | What this dataset counts, what it leaves out, where the numbers come from, known limits, versioning and correction |
 | [`citation.md`](citation.md) | How to cite the dataset, how to cite one product family rather than the whole file, the archived snapshots to quote when a URL has to stay fixed |
+| [`tariff-headings.md`](tariff-headings.md) | How a trade family relates to a customs heading, where the two axes do not line up (Bath & sanitaryware alone reaches HS 6910, HS 8481.80 and furniture), and the heading pages behind that |
 | [`check-a-chinese-supplier.md`](check-a-chinese-supplier.md) | The second question after geography: whether the company holding a quotation is the entity you think it is (18-character unified social credit code, four fields that must agree, what the scope of business does not prove) |
 
 ## Root files a tool reads first
