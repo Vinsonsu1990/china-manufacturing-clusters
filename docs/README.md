@@ -2,6 +2,8 @@
 
 Short notes that back the files in the repository root. Nothing here is required reading to use the CSVs; it is here so a reader can check how a row was made and where its limits are.
 
+The same files are also listed, with the row count, byte size and MD5 of each, at <https://vehun.com/datasets> — that page is the one to open when a local copy and a download disagree.
+
 | File | What it answers |
 |---|---|
 | [`dataset-card.md`](dataset-card.md) | What this dataset counts, what it leaves out, where the numbers come from, known limits, versioning and correction |
