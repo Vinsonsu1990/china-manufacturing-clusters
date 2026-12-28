@@ -18,6 +18,12 @@ Short notes that back the files in the repository root. Nothing here is required
 | `CITATION.cff` | Citation File Format record, so GitHub's "Cite this repository" button produces the entry |
 | `cluster-summary.csv` | Twenty rows, one per product family: read this before opening 293 KB of figures |
 
+## Runnable example
+
+| File | What it does |
+|---|---|
+| [`../notebooks/starter.py`](../notebooks/starter.py) | Loads the four CSVs from `CLUSTERS_DIR` (defaults to the Kaggle dataset mount), prints the shape of each file, ranks product families by how many figures and how many distinct publishers they carry, lists every Bath & sanitaryware town, and prints each Chaozhou figure next to its publishing body and URL. Run it with `CLUSTERS_DIR=. python notebooks/starter.py`; the printout is meant to be read row by row with `published_source`, not as a summary number. |
+
 ## Corrections
 
 Data corrections go through the structured issue form (`.github/ISSUE_TEMPLATE/data-correction.yml`): file, row (place and family), what is wrong, publishing source URL, publisher and month. A correction that cannot name a publishing body is not applied, because the dataset's only claim is that a body published each number.
