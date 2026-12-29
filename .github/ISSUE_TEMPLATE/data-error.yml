@@ -1,0 +1,45 @@
+name: Wrong or outdated figure
+description: A number in cluster-figures.csv or cluster-summary.csv does not match its source
+title: "[data] <slug>: <what is wrong>"
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Figure slug
+      description: Value of the slug column, for example made-in-chaozhou
+      placeholder: made-in-chaozhou
+    validations:
+      required: true
+  - type: dropdown
+    id: file
+    attributes:
+      label: Which file
+      options:
+        - cluster-figures.csv
+        - cluster-summary.csv
+        - clusters.csv or towns.csv
+        - cluster-summary.json
+        - README or docs
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the value as published, then give the value that should replace it and why.
+      placeholder: "Published: 40 percent of China sanitaryware output. Should be: ... because ..."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL for the corrected value
+      description: A government, statistical-bureau or trade-press page. Not a screenshot, not a reseller page.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+    validations:
+      required: false
