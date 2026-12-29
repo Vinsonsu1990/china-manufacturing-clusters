@@ -140,16 +140,17 @@ Every trade Foshan hosts:
 grep ',"Foshan",' towns.csv
 ```
 
-Towns making sanitaryware:
+Towns making sanitaryware (one row per place and trade):
 
 ```bash
-awk -F'\u0022,\u0022' 'NR>1 && $1=="Bath & sanitaryware" {print $3}' clusters.csv
+grep 'Bath & sanitaryware' clusters.csv
 ```
 
-Places that carry more than one trade:
+Places that carry more than one trade — the count, then the rows:
 
 ```bash
-awk -F'\u0022,\u0022' 'NR>1 && $5>1 {print $1" — "$5" trades: "$4}' towns.csv
+grep -c ';' towns.csv
+grep ';' towns.csv | head -10
 ```
 
 The families with the most published figures:
