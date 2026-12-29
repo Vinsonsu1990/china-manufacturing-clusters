@@ -7,8 +7,8 @@ A one-page record of what this dataset counts, what it does not, and where its l
 | | |
 |---|---|
 | Name | China manufacturing clusters: place, trade, published output figures |
-| Version | 2026.12 |
-| DOI | 10.5281/zenodo.25391933 |
+| Version | 2026.12.1 |
+| DOI | 10.5281/zenodo.25391932 (all-versions); 10.5281/zenodo.25576722 is the 2026.12.1 archive |
 | Licence | Data CC BY 4.0, attribution "VEHUN (vehun.com)". Code MIT |
 | Maintainer | Vinson Su, VEHUN |
 | Machine-readable package | `datapackage.json` (Frictionless Data Package) |
@@ -46,6 +46,6 @@ Every figure row carries publisher, month and year, and the page it was read fro
 
 ## Versioning and correction
 
-- Snapshots are archived; the DOI above resolves to the archived version. Cite the version you used.
+- Snapshots are archived. The DOI above is the all-versions DOI: it resolves to the newest archive, so a citation does not go stale. Name the version you used in the citation, as the archive labels it.
 - Corrections are accepted as a GitHub issue using the structured data-correction form: file, row (place and family), what is wrong, publishing source URL, publisher and month.
 - Corrections that cannot name a publishing body are not applied, because the dataset's only claim is that a body published each number.
