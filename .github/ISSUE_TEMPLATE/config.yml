@@ -6,6 +6,9 @@ contact_links:
   - name: How each figure was sourced
     url: https://vehun.com/sources
     about: Which registers and statistics releases the dataset reads, and where each one stops.
+  - name: File list, row counts and checksums
+    url: https://vehun.com/datasets
+    about: Each CSV and the JSON build with its row count, byte size and SHA-256, so a re-download can be checked before it is cited.
   - name: Check an 18-character credit code
     url: https://vehun.com/uscc-check
     about: Validates a unified social credit code offline in the browser, then reads the register, entity type and province out of the code.
