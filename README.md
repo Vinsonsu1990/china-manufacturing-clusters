@@ -244,3 +244,32 @@ Data: CC BY 4.0, attribution "VEHUN (vehun.com)". Code: MIT.
 If you want the shape of the dataset before the detail: `docs/dataset-card.md` is the one-page card — what is counted, what is left out, where the numbers come from, known limits, versioning and correction. `docs/README.md` indexes the notes in that folder.
 
 If you are reading this with code rather than eyes: `datapackage.json` describes the same four CSVs as a [Frictionless Data Package](https://specs.frictionlessdata.io/data-package/) — field names, types, primary keys, licence and homepage — so a catalogue or a notebook can load the schema without parsing 293 KB of CSV.
+
+## Data maintenance
+
+The links are checked, not just the figures. On 2026-12-30 every one of the 583 unique `url` values in
+`cluster-figures.csv` was fetched, and whatever failed was then opened by hand in an ordinary browser: some
+government sites refuse datacentre IPs, and a page nobody can open from a server is not a page nobody can open at all.
+
+Outcome: 504 answered 200 on the first request; 51 more answered 200 once an incomplete certificate chain on a
+`.gov.cn` host was bypassed; 5 that looked dead from the test server opened normally in a browser and were left alone.
+Nine links behind fifteen rows had genuinely been withdrawn by their publishers. Each now points somewhere live:
+
+| Rows affected | Was | Now |
+| --- | --- | --- |
+| Pingdu eyelashes (2) | deleted city page | Workers' Daily, April 2025 (via Xinhua) |
+| Shunde appliances (1) | dead council link | Southern+, August 2023 review of the cluster |
+| Wuxi e-bikes (1) | dead district page | Xishan district government, June 2026 |
+| Wenzhou lighters and razors (4) | `shturl.cc` shortener that resolves to nothing | Wenzhou University case-study PDF on the two trades |
+| Dongfeng kitchen appliances (3) | 2026 town work report, deleted | Dongfeng town pages on `zs.gov.cn` (economy share, exports, firm structure) |
+| Wuyi power tools — Jinhua context (1) | 404 city page | Zhejiang Daily, April 2025 |
+| Wuyi power tools — chain output (1) | The Paper article, ID recycled | Wuyi county news service, December 2026 — value restated at RMB 18 billion+ |
+| Wenzhou pump-and-valve share (1) | Wenzhou municipal page, withdrawn | Wayback Machine copy of the same page (July 2024) |
+| Dachong rosewood, firm count (1) | environmental-plan PDF, attachment deleted | Dachong town work report 2025 — the row now carries the 2024 fair's exhibitor count, because the original firm count has no retrievable source |
+
+Some detail was lost in the process and not replaced with a substitute: the Dongfeng output and export values,
+and the Wenzhou lighter "sold in 100+ countries" line, each of which only ever existed on the deleted page. A figure
+with no retrievable source is removed rather than left pointing at a dead link.
+
+`SHA256SUMS.txt` is regenerated on every correction, so a download can be checked against the current release;
+no figure in these files changes silently.
