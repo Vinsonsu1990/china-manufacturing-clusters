@@ -54,6 +54,11 @@ Every file is also listed with its row count, byte size and MD5 at
 <https://vehun.com/datasets> — if a downloaded copy disagrees with the checksum there, the
 download is incomplete rather than a different version.
 
+The site publishes a fifth file, `ports.csv` (53 rows: the sea ports, land crossings and
+rail corridors used in the lead-time notes). It is not one of the four CSVs above and is
+not in the archived release — it is a lookup table for the notes, not part of the cluster
+counts.
+
 ## Files
 
 | File | Rows | One row per | Use it for |
