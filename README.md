@@ -54,6 +54,8 @@ Every file is also listed with its row count, byte size and MD5 at
 <https://vehun.com/datasets> — if a downloaded copy disagrees with the checksum there, the
 download is incomplete rather than a different version.
 
+Two files in this repository make a download checkable without the site. `cluster-summary.json` is the same twenty families as `cluster-summary.csv` with the numbers typed instead of quoted, and version, DOI and attribution in the header - for code that would rather not parse a CSV. `SHA256SUMS.txt` carries one SHA-256 line per CSV: run `sha256sum -c SHA256SUMS.txt` in the directory you downloaded into and each file reports OK. The MD5 values stay on the site page for readers without a shell.
+
 The site publishes a fifth file, `ports.csv` (53 rows: the sea ports, land crossings and
 rail corridors used in the lead-time notes). It is not one of the four CSVs above and is
 not in the archived release — it is a lookup table for the notes, not part of the cluster
