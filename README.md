@@ -50,6 +50,10 @@ and the citation format — read that before reusing the numbers in an evaluatio
 Rendered as one searchable table, one section and one anchor per trade:
 <https://vehun.com/cluster-figures>.
 
+Every file is also listed with its row count, byte size and MD5 at
+<https://vehun.com/datasets> — if a downloaded copy disagrees with the checksum there, the
+download is incomplete rather than a different version.
+
 ## Files
 
 | File | Rows | One row per | Use it for |
@@ -139,13 +143,13 @@ grep ',"Foshan",' towns.csv
 Towns making sanitaryware:
 
 ```bash
-awk -F'","' 'NR>1 && $1=="Bath & sanitaryware" {print $3}' clusters.csv
+awk -F'\",\"' 'NR>1 && $1=="Bath & sanitaryware" {print $3}' clusters.csv
 ```
 
 Places that carry more than one trade:
 
 ```bash
-awk -F'","' 'NR>1 && $5>1 {print $1" — "$5" trades: "$4}' towns.csv
+awk -F'\",\"' 'NR>1 && $5>1 {print $1" — "$5" trades: "$4}' towns.csv
 ```
 
 The families with the most published figures:
