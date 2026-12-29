@@ -1,0 +1,40 @@
+name: New cluster or sourced figure
+description: Suggest a manufacturing town, a trade, or a sourced figure we do not have yet
+title: "[new] <town or cluster> - <trade>"
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Town, district or city
+      description: The production place, written as place + province, for example Cizao, Fujian
+    validations:
+      required: true
+  - type: input
+    id: trade
+    attributes:
+      label: Trade or product family
+      description: For example ceramic tiles, sanitaryware, faucets, daily-use ceramics
+    validations:
+      required: true
+  - type: textarea
+    id: figure
+    attributes:
+      label: The figure, with unit and year
+      description: One figure per issue is enough. Say what is counted (output value, pieces, share of national output) and for which year.
+      placeholder: "About 600 million square metres of ceramic tiles per year, 2025"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: A government, statistical-bureau, association or trade-press page that states this figure.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else worth knowing
+      description: Optional. Competing figures, a closure or relocation, a translation nuance.
+    validations:
+      required: false
