@@ -16,6 +16,13 @@ third trade is usually where the paperwork gets thin.
 The same rows, each linked to a long note and to the output figures the local government
 publishes about that cluster, are browsable on [vehun.com/cluster-directory](https://vehun.com/cluster-directory).
 
+The same 191 towns are also counted once by province — 18 provincial units, Zhejiang 44 and
+Guangdong 43 at the top, Shanghai 1 at the bottom — at
+[vehun.com/insights/clusters-by-province](https://vehun.com/insights/clusters-by-province).
+That view answers a question the directory cannot: how many places inside one province make
+this trade, and which province carries a trade on its own. It reads `towns.csv` and
+`clusters.csv` and is regenerated from them, so it never disagrees with the download.
+
 ## Who this dataset is for
 
 Buyers and researchers who want to fix the geography before contacting anyone: which town
