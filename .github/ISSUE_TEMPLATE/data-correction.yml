@@ -1,0 +1,59 @@
+name: Data correction
+ description: A row, a figure or a source link in this dataset is wrong or has gone dead. Tell us which row and what the better source is.
+title: "[correction] <place or family> — <what is wrong>"
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking a row against its source. This dataset is refreshed quarterly; corrections are folded into the next release and the row keeps a date.
+
+        Please fill in the file, the row and the source you checked. One issue can carry several rows; keep one correction per comment.
+  - type: input
+    id: file
+    attributes:
+      label: Which file
+      description: towns.csv, clusters.csv, cluster-figures.csv or cluster-summary.csv
+      placeholder: cluster-figures.csv
+    validations:
+      required: true
+  - type: input
+    id: row
+    attributes:
+      label: Which row
+      description: The place, family or slug that identifies the row — copy the value, do not retype it.
+      placeholder: Chaozhou / bath-sanitaryware
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: The figure, the wording, or the source link. Quote what the file says now.
+      placeholder: The figure says 560万 units, but the linked page says ...
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source you checked
+      description: A public URL that opens. Government, statistical bureau or the institution's own page, please — not a repost.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Better source, if you have one
+      description: Optional. An archive copy or a current page from the same institution is the ideal replacement.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Two quick checks
+      options:
+        - label: The link I am quoting opens for me now.
+          required: true
+        - label: I am not asking for a supplier recommendation or a quotation here — this is a data correction only.
+          required: true
