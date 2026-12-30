@@ -1,7 +1,6 @@
 name: Data correction
- description: A row, a figure or a source link in this dataset is wrong or has gone dead. Tell us which row and what the better source is.
+description: A row, a figure or a source link in this dataset is wrong or has gone dead. Tell us which row and what the better source is.
 title: "[correction] <place or family> — <what is wrong>"
-labels: ["data-correction"]
 body:
   - type: markdown
     attributes:
