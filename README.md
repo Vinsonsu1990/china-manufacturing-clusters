@@ -40,7 +40,7 @@ copies in this repository — cite whichever is more convenient for the reader:
 |---|---|
 | <https://vehun.com/datasets/clusters.csv> | 71,411 |
 | <https://vehun.com/datasets/towns.csv> | 35,886 |
-| <https://vehun.com/datasets/cluster-figures.csv> | 293,004 |
+| <https://vehun.com/datasets/cluster-figures.csv> | 293,740 |
 | <https://vehun.com/datasets/cluster-summary.csv> | 2,574 |
 
 The archived release (v2026.12.1, see [Citation](#citation)) also ships a two-page
