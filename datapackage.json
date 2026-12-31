@@ -118,6 +118,27 @@
         ],
         "primaryKey": ["family"]
       }
+    },
+    {
+      "name": "ports",
+      "path": "https://vehun.com/datasets/ports.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per seaport, land crossing or rail gateway used to move goods out of the production regions (53 rows). Published on vehun.com rather than in this repository: it is a service note, not a cluster record, so it is not part of the archived CSV set. Each row names the gateway, the province behind it, whether it offers direct sailings or services, and the corridor it serves.",
+      "schema": {
+        "fields": [
+          { "name": "type", "type": "string", "description": "seaport, land or rail" },
+          { "name": "port", "type": "string" },
+          { "name": "chinese", "type": "string", "description": "Name as written in Chinese" },
+          { "name": "province", "type": "string" },
+          { "name": "coast", "type": "string", "description": "Coastal region or inland corridor" },
+          { "name": "services", "type": "string", "description": "Whether direct services call there" },
+          { "name": "hinterland_or_border", "type": "string", "description": "Production region or border the gateway serves" },
+          { "name": "note", "type": "string", "description": "What the gateway is used for, and the caveat" }
+        ],
+        "primaryKey": ["port"]
+      }
     }
   ]
 }
