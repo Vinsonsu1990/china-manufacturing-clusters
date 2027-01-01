@@ -38,6 +38,23 @@ The figures are read from published local government, statistics bureau and indu
 sources, and every row names the body that published it. The dataset locates production
 clusters; it does not rank suppliers, certify factories or recommend manufacturers.
 
+## Where else these rows are filed
+
+Five places hold some of these rows. Each exists for a different reader; none of them is a
+different dataset.
+
+| Place | Link | What is there |
+|---|---|---|
+| One table, 904 figures | <https://vehun.com/cluster-figures> | every figure with its publisher, one anchor per family |
+| File listing with checksums | <https://vehun.com/datasets> | the five CSVs with row counts, bytes and MD5, plus `schema.org/Dataset` markup a catalogue can read |
+| The same rows as counts | <https://vehun.com/cluster-data> | 18 provincial units and 20 families, recounted from the directory |
+| Kaggle mirror | <https://www.kaggle.com/datasets/vinsonsu1990/china-manufacturing-clusters-191-towns-20-trades> | read-only copy of an earlier snapshot, before the corrections listed under Data maintenance |
+| Archived snapshot (DOI) | <https://doi.org/10.5281/zenodo.25391932> | v2026.12.1 with the two-page data descriptor |
+
+Both site pages carry `schema.org/Dataset` markup with the CSV URLs, the licence and the
+DOI in it, so a dataset catalogue that crawls them does not have to read this page to find
+the files. Where a copy and this repository disagree, the repository is the newer one.
+
 ## Download
 
 The same four files are served from the site as `text/csv`, byte for byte identical to the
